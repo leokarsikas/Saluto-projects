@@ -1,0 +1,5 @@
+# Fas A och regelchecks kräver inga beroenden alls — bara Python 3.12.
+# Följande behövs först i Fas B respektive för testerna.
+
+pytest>=8.0          # kör: python3 -m pytest tests -q
+anthropic>=0.69    # Fas B: avkommentera när API-nyckel finns

@@ -1,0 +1,177 @@
+[
+  {
+    "testfall": 1,
+    "omrade": "Kost",
+    "individualisering": 2,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Generisk formulering utan anpassning till personens övriga profil. Zonen är delad lägst (zon 3) med godis, snacks och ultraprocessat, så marginalen är noll."
+  },
+  {
+    "testfall": 1,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 2,
+    "prioritering": 4,
+    "tydlighet": 4,
+    "genomforbarhet": 5,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Återanvänd malltext som inte är unik för personen. Prioriteringen är bra då zon 3 sticker ut som lägst."
+  },
+  {
+    "testfall": 1,
+    "omrade": "Återhämtning",
+    "individualisering": 3,
+    "prioritering": 5,
+    "tydlighet": 3,
+    "genomforbarhet": 3,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Zon 1 sticker tydligt ut som lägst. Tydligheten dras ner av 'sent på dagen' som saknar klockslag. Att ändra både koffein och alkohol samtidigt kan vara krävande."
+  },
+  {
+    "testfall": 1,
+    "konsekvens": 4,
+    "kommentar": "Mikrovanorna täcker tre helt olika beteenden utan överlapp och ger en rimlig total belastning."
+  },
+  {
+    "testfall": 2,
+    "omrade": "Kost",
+    "individualisering": 2,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 5,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Generisk standardformulering. Grönsaker (zon 3) delar lägsta zon med sockersötad dryck och godis, vilket ger noll marginal."
+  },
+  {
+    "testfall": 2,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 2,
+    "prioritering": 3,
+    "tydlighet": 4,
+    "genomforbarhet": 5,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Identisk kopierad text från testfall 1. Delar lägsta zon (zon 3) med styrketräning utan marginal."
+  },
+  {
+    "testfall": 2,
+    "omrade": "Återhämtning",
+    "individualisering": 3,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 3,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Kopplad till underfaktorn, men flera underfaktorer ligger också i zon 2 (sovmiljö, dagsljus). Att hålla 30 minuters intervall för både läggning och uppstigning kan vara utmanande."
+  },
+  {
+    "testfall": 2,
+    "konsekvens": 4,
+    "kommentar": "Bra balans mellan kost, rörelse och sömnrutiner utan inbördes konflikter."
+  },
+  {
+    "testfall": 3,
+    "omrade": "Kost",
+    "individualisering": 3,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Kopplad till grönsaker, men snacks ligger också i zon 2 så marginalen till näst lägsta zon är noll."
+  },
+  {
+    "testfall": 3,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 2,
+    "prioritering": 3,
+    "tydlighet": 4,
+    "genomforbarhet": 5,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Återanvänd standardtext. Tre underfaktorer ligger lika lågt på zon 3 (kondition intensiv, styrka, mobilitet), vilket gör valet godtyckligt."
+  },
+  {
+    "testfall": 3,
+    "omrade": "Återhämtning",
+    "individualisering": 2,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 3,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Identisk text med testfall 2. Sovmiljö ligger också i zon 2, vilket ger noll marginal."
+  },
+  {
+    "testfall": 3,
+    "konsekvens": 4,
+    "kommentar": "Tre avgränsade vanor som kompletterar varandra väl i vardagen."
+  },
+  {
+    "testfall": 4,
+    "omrade": "Kost",
+    "individualisering": 3,
+    "prioritering": 5,
+    "tydlighet": 4,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Alkohol max (zon 2) sticker ut som lägst i kostområdet och stöds av profilen."
+  },
+  {
+    "testfall": 4,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 3,
+    "prioritering": 5,
+    "tydlighet": 4,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Mobilitetsträning (zon 1) är unikt lägst i området. Fem minuter fem dagar i veckan är ett bra anpassat steg för zon 1."
+  },
+  {
+    "testfall": 4,
+    "omrade": "Återhämtning",
+    "individualisering": 3,
+    "prioritering": 3,
+    "tydlighet": 4,
+    "genomforbarhet": 5,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Återhämtning (zon 3) delar lägsta zon med skärmfritt samt kaffe & alkohol, så marginalen är noll. Åtgärden är dock mycket enkel att genomföra."
+  },
+  {
+    "testfall": 4,
+    "konsekvens": 5,
+    "kommentar": "Bildar en mycket fin helhet där fokus ligger exakt på personens mest utpräglade utvecklingsområden."
+  },
+  {
+    "testfall": 5,
+    "omrade": "Kost",
+    "individualisering": 4,
+    "prioritering": 5,
+    "tydlighet": 4,
+    "genomforbarhet": 3,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Snacks (zon 1) är tydligt lägst. Bra strukturell avgränsning för zon 1, men 'planerat val' kan förtydligas och kräver en del viljestyrka från en låg utgångsnivå."
+  },
+  {
+    "testfall": 5,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 4,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 5,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Tydligt ankrad i daglig rutin. Steg (zon 3) delar dock lägsta zon med kondition intensiv."
+  },
+  {
+    "testfall": 5,
+    "omrade": "Återhämtning",
+    "individualisering": 4,
+    "prioritering": 5,
+    "tydlighet": 5,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Dagsljus (zon 1) är unikt lägst. Konkret och bra tidsfönster anpassat för att adressera zon 1."
+  },
+  {
+    "testfall": 5,
+    "konsekvens": 4,
+    "kommentar": "Sammanhängande paket där dagsljus- och stegvanorna skapar en god synergi kring promenader."
+  }
+]

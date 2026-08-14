@@ -1,0 +1,877 @@
+[
+  {
+    "testfall": 1,
+    "omrade": "Kost",
+    "individualisering": 2,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Generisk formulering. Delar lägsta zon (3) med tre andra faktorer, noll i marginal."
+  },
+  {
+    "testfall": 1,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 2,
+    "prioritering": 4,
+    "tydlighet": 4,
+    "genomforbarhet": 5,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Standardtext. Mobilitet är dock tydligt lägst med zon 3, vilket gör det till rätt val."
+  },
+  {
+    "testfall": 1,
+    "omrade": "Återhämtning",
+    "individualisering": 3,
+    "prioritering": 5,
+    "tydlighet": 3,
+    "genomforbarhet": 3,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Zon 1 är unikt lägst. Uttrycket 'sent på dagen' är vagt och att minska två ämnen direkt är krävande."
+  },
+  {
+    "testfall": 1,
+    "konsekvens": 4,
+    "kommentar": "Bra spridning på vanorna, rimlig helhet."
+  },
+  {
+    "testfall": 2,
+    "omrade": "Kost",
+    "individualisering": 2,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 5,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Standardformulering. Grönsaker delar zon 3 med två andra, ingen marginal."
+  },
+  {
+    "testfall": 2,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 2,
+    "prioritering": 3,
+    "tydlighet": 4,
+    "genomforbarhet": 5,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Standardtext. Delar zon 3 med styrketräning, marginell prioritering."
+  },
+  {
+    "testfall": 2,
+    "omrade": "Återhämtning",
+    "individualisering": 3,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 3,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Delar zon 2 med sovmiljö och dagsljus. Intervall på 30 minuter i båda ändar kan vara tufft."
+  },
+  {
+    "testfall": 2,
+    "konsekvens": 4,
+    "kommentar": "Rimlig helhet utan inbördes konflikter."
+  },
+  {
+    "testfall": 3,
+    "omrade": "Kost",
+    "individualisering": 3,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Delar lägsta zon (2) med snacks, valet är i praktiken godtyckligt."
+  },
+  {
+    "testfall": 3,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 2,
+    "prioritering": 3,
+    "tydlighet": 4,
+    "genomforbarhet": 5,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Delar zon 3 med flera områden, noll marginal."
+  },
+  {
+    "testfall": 3,
+    "omrade": "Återhämtning",
+    "individualisering": 2,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 3,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Identisk med testfall 2. Delar zon 2 med sovmiljö."
+  },
+  {
+    "testfall": 3,
+    "konsekvens": 3,
+    "kommentar": "Fungerar sida vid sida men saknar tydlig synergi eller logik i prioriteringarna."
+  },
+  {
+    "testfall": 4,
+    "omrade": "Kost",
+    "individualisering": 3,
+    "prioritering": 5,
+    "tydlighet": 4,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Alkohol max är unikt lägst på zon 2. Rimligt anpassat råd."
+  },
+  {
+    "testfall": 4,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 3,
+    "prioritering": 5,
+    "tydlighet": 4,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Mobilitet unikt lägst på zon 1. Tydligt och bra insteg."
+  },
+  {
+    "testfall": 4,
+    "omrade": "Återhämtning",
+    "individualisering": 3,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 5,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Delar zon 3 med flera, men mycket konkret och enkel start."
+  },
+  {
+    "testfall": 4,
+    "konsekvens": 5,
+    "kommentar": "Träffsäkert paket som adresserar de faktiskt lägsta zonerna utan att överbelasta."
+  },
+  {
+    "testfall": 5,
+    "omrade": "Kost",
+    "individualisering": 4,
+    "prioritering": 5,
+    "tydlighet": 4,
+    "genomforbarhet": 3,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Snacks är tydligt lägst (zon 1). Kräver en del viljestyrka att planera vid denna utgångsnivå."
+  },
+  {
+    "testfall": 5,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 4,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 5,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Smidig vana kopplad till måltid, mycket genomförbart. Delar dock zon 3 med kondition."
+  },
+  {
+    "testfall": 5,
+    "omrade": "Återhämtning",
+    "individualisering": 4,
+    "prioritering": 5,
+    "tydlighet": 5,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Dagsljus unikt lägst (zon 1). Konkret och bra tidsfönster angivet."
+  },
+  {
+    "testfall": 5,
+    "konsekvens": 5,
+    "kommentar": "Mycket bra helhet där promenad och dagsljus effektivt kan kombineras."
+  },
+  {
+    "testfall": 6,
+    "omrade": "Kost",
+    "individualisering": 2,
+    "prioritering": 4,
+    "tydlighet": 4,
+    "genomforbarhet": 3,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Snacks zon 2 är lägst. Generisk standardtext som används i flera profiler."
+  },
+  {
+    "testfall": 6,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 2,
+    "prioritering": 4,
+    "tydlighet": 4,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Mobilitet zon 1 är lägst med tydlig marginal. Standardtext."
+  },
+  {
+    "testfall": 6,
+    "omrade": "Återhämtning",
+    "individualisering": 3,
+    "prioritering": 4,
+    "tydlighet": 5,
+    "genomforbarhet": 5,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Sovmiljö zon 1 är lägst. Konkret och väldigt lätt att genomföra."
+  },
+  {
+    "testfall": 6,
+    "konsekvens": 4,
+    "kommentar": "Bra paket som adresserar tre låga områden effektivt."
+  },
+  {
+    "testfall": 7,
+    "omrade": "Kost",
+    "individualisering": 2,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 5,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Övrigt vald trots att alla zoner är 3-4. Rimligt råd men noll marginal till lägsta faktiska zon."
+  },
+  {
+    "testfall": 7,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 4,
+    "prioritering": 5,
+    "tydlighet": 5,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Stillasittande unikt lägst (zon 1). Litet, konkret och tidsbundet steg."
+  },
+  {
+    "testfall": 7,
+    "omrade": "Återhämtning",
+    "individualisering": 4,
+    "prioritering": 4,
+    "tydlighet": 5,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Nedvarvning unikt lägst (zon 1). Tydliga exempel gör handlingen genomförbar."
+  },
+  {
+    "testfall": 7,
+    "konsekvens": 4,
+    "kommentar": "Starkt och tydligt paket som tar tag i personens lägsta zoner över lag."
+  },
+  {
+    "testfall": 8,
+    "omrade": "Kost",
+    "individualisering": 2,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 5,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Delar zon 3 med tre andra underfaktorer, ingen uppenbar prioritering."
+  },
+  {
+    "testfall": 8,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 2,
+    "prioritering": 3,
+    "tydlighet": 4,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Delar zon 2 med steg och kondition intensiv."
+  },
+  {
+    "testfall": 8,
+    "omrade": "Återhämtning",
+    "individualisering": 2,
+    "prioritering": 2,
+    "tydlighet": 5,
+    "genomforbarhet": 5,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Övrigt vald trots att nedvarvning/kaffe är zon 2. Försvarbart men svagt."
+  },
+  {
+    "testfall": 8,
+    "konsekvens": 3,
+    "kommentar": "Fungerar i vardagen men prioriteringarna är svaga rakt igenom."
+  },
+  {
+    "testfall": 9,
+    "omrade": "Kost",
+    "individualisering": 4,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Frukt delar zon 2. Konkret och bra planering via förberedelse kvällen innan."
+  },
+  {
+    "testfall": 9,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 3,
+    "prioritering": 2,
+    "tydlighet": 4,
+    "genomforbarhet": 5,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Övrigt vald trots flera andra zon 3. Bra med ankare men otydligt varför just detta valdes."
+  },
+  {
+    "testfall": 9,
+    "omrade": "Återhämtning",
+    "individualisering": 3,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Dagsljus delar zon 2 med andra områden. Standardtext."
+  },
+  {
+    "testfall": 9,
+    "konsekvens": 3,
+    "kommentar": "Rimlig helhet men utan stark inbördes röd tråd."
+  },
+  {
+    "testfall": 10,
+    "omrade": "Kost",
+    "individualisering": 2,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Delar zon 3 med flertalet faktorer. Standardtext."
+  },
+  {
+    "testfall": 10,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 3,
+    "prioritering": 4,
+    "tydlighet": 4,
+    "genomforbarhet": 3,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Styrketräning unikt lägst (zon 2). Två pass kan dock vara ett ganska stort steg från låg nivå."
+  },
+  {
+    "testfall": 10,
+    "omrade": "Återhämtning",
+    "individualisering": 3,
+    "prioritering": 4,
+    "tydlighet": 4,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Återhämtning unikt lägst (zon 1). 'Korta' är något vagt, men fullt hanterbart."
+  },
+  {
+    "testfall": 10,
+    "konsekvens": 4,
+    "kommentar": "Träffar rätt zoner och balanserar belastningen väl."
+  },
+  {
+    "testfall": 11,
+    "omrade": "Kost",
+    "individualisering": 2,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 5,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Frukt delar zon 3 med många andra faktorer."
+  },
+  {
+    "testfall": 11,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 4,
+    "prioritering": 4,
+    "tydlighet": 5,
+    "genomforbarhet": 3,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Kondition unikt lägst (zon 2). Intervaller kan dock vara ett tungt insteg."
+  },
+  {
+    "testfall": 11,
+    "omrade": "Återhämtning",
+    "individualisering": 2,
+    "prioritering": 3,
+    "tydlighet": 4,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Återhämtning delar zon 2 med sovmiljö."
+  },
+  {
+    "testfall": 11,
+    "konsekvens": 4,
+    "kommentar": "Intervaller tar energi, men kost och återhämtning är enkla och balanserar."
+  },
+  {
+    "testfall": 12,
+    "omrade": "Kost",
+    "individualisering": 4,
+    "prioritering": 4,
+    "tydlighet": 4,
+    "genomforbarhet": 3,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Alkohol unikt lägst (zon 1). Konkret minskning som kan vara utmanande i praktiken."
+  },
+  {
+    "testfall": 12,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 2,
+    "prioritering": 3,
+    "tydlighet": 4,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Mobilitet delar zon 2 med stillasittande."
+  },
+  {
+    "testfall": 12,
+    "omrade": "Återhämtning",
+    "individualisering": 4,
+    "prioritering": 5,
+    "tydlighet": 5,
+    "genomforbarhet": 3,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Skärmfritt unikt lägst (zon 1). Ladda mobilen utanför sovrummet är effektivt men krävande."
+  },
+  {
+    "testfall": 12,
+    "konsekvens": 4,
+    "kommentar": "Ett ganska tufft men konsekvent paket för att bryta ogynnsamma mönster."
+  },
+  {
+    "testfall": 13,
+    "omrade": "Kost",
+    "individualisering": 2,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Grönsaker delar zon 2 med alkohol max."
+  },
+  {
+    "testfall": 13,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 3,
+    "prioritering": 4,
+    "tydlighet": 5,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Stillasittande unikt lägst (zon 2). Tydligt med larm och tidsangivelse."
+  },
+  {
+    "testfall": 13,
+    "omrade": "Återhämtning",
+    "individualisering": 3,
+    "prioritering": 4,
+    "tydlighet": 5,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Nedvarvning unikt lägst (zon 2). Mycket bra konkreta exempel på aktivitet."
+  },
+  {
+    "testfall": 13,
+    "konsekvens": 4,
+    "kommentar": "Balanserad och genomförbar helhet."
+  },
+  {
+    "testfall": 14,
+    "omrade": "Kost",
+    "individualisering": 1,
+    "prioritering": 1,
+    "tydlighet": 5,
+    "genomforbarhet": 5,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Uselt val av prioritering. Övrigt vald när Snacks är på zon 1, vilket borde ha prioriterats."
+  },
+  {
+    "testfall": 14,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 2,
+    "prioritering": 3,
+    "tydlighet": 4,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Mobilitet delar zon 1 med stillasittande och kondition lågintensiv."
+  },
+  {
+    "testfall": 14,
+    "omrade": "Återhämtning",
+    "individualisering": 2,
+    "prioritering": 4,
+    "tydlighet": 4,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Återhämtning unikt lägst (zon 1). Något generisk i formuleringen."
+  },
+  {
+    "testfall": 14,
+    "konsekvens": 2,
+    "kommentar": "Missar totalt det mest akuta på kosten (zon 1 snacks), vilket fäller helheten."
+  },
+  {
+    "testfall": 15,
+    "omrade": "Kost",
+    "individualisering": 2,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 5,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Frukt delar zon 3 med många andra alternativ."
+  },
+  {
+    "testfall": 15,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 2,
+    "prioritering": 3,
+    "tydlighet": 4,
+    "genomforbarhet": 5,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Mobilitet delar zon 3 med flera områden."
+  },
+  {
+    "testfall": 15,
+    "omrade": "Återhämtning",
+    "individualisering": 2,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Nedvarvning delar zon 2 med kaffe & alkohol."
+  },
+  {
+    "testfall": 15,
+    "konsekvens": 3,
+    "kommentar": "Tre standardvanor utan tydlig prioritering, dock ofarligt i praktiken."
+  },
+  {
+    "testfall": 16,
+    "omrade": "Kost",
+    "individualisering": 4,
+    "prioritering": 5,
+    "tydlighet": 4,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Fibrer (zon 3) svarar perfekt mot blodfetternas höga förbättringspotential (+0.17)."
+  },
+  {
+    "testfall": 16,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 3,
+    "prioritering": 5,
+    "tydlighet": 5,
+    "genomforbarhet": 2,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Kondition intensiv är zon 1. Att gå direkt till 6x1 min intervaller är för krävande som start."
+  },
+  {
+    "testfall": 16,
+    "omrade": "Återhämtning",
+    "individualisering": 2,
+    "prioritering": 2,
+    "tydlighet": 5,
+    "genomforbarhet": 5,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Övrigt vald istället för nedvarvning som faktiskt var lägst (zon 2)."
+  },
+  {
+    "testfall": 16,
+    "konsekvens": 2,
+    "kommentar": "Ojämnt paket. Fys-vanan är alldeles för krävande för en zon 1 och återhämtningen missar lägsta zon."
+  },
+  {
+    "testfall": 17,
+    "omrade": "Kost",
+    "individualisering": 3,
+    "prioritering": 5,
+    "tydlighet": 4,
+    "genomforbarhet": 3,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Alkohol total unikt lägst (zon 1). Rimlig riktning men kräver omställning."
+  },
+  {
+    "testfall": 17,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 3,
+    "prioritering": 4,
+    "tydlighet": 5,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Stillasittande unikt lägst (zon 2). Väldigt tydlig och mätbar."
+  },
+  {
+    "testfall": 17,
+    "omrade": "Återhämtning",
+    "individualisering": 3,
+    "prioritering": 4,
+    "tydlighet": 5,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Nedvarvning unikt lägst (zon 1). Standardiserad men tydlig."
+  },
+  {
+    "testfall": 17,
+    "konsekvens": 5,
+    "kommentar": "Träffar de absolut lägsta zonerna klockrent över hela brädet."
+  },
+  {
+    "testfall": 18,
+    "omrade": "Kost",
+    "individualisering": 3,
+    "prioritering": 3,
+    "tydlighet": 4,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Fibrer delar zon 2 med grönsaker och ultraprocessat."
+  },
+  {
+    "testfall": 18,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 2,
+    "prioritering": 2,
+    "tydlighet": 4,
+    "genomforbarhet": 5,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Övrigt vald när intensiv kondition var lägre (zon 2)."
+  },
+  {
+    "testfall": 18,
+    "omrade": "Återhämtning",
+    "individualisering": 3,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 3,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Regelbundenhet delar zon 1 med nedvarvning. Intervall på 30 min kan bli stressigt."
+  },
+  {
+    "testfall": 18,
+    "konsekvens": 3,
+    "kommentar": "Spretigt och missar fys-prioriteringen helt."
+  },
+  {
+    "testfall": 19,
+    "omrade": "Kost",
+    "individualisering": 4,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 3,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Sötad dryck delar zon 2. Konkret regel som dock kräver viljestyrka från zon 2."
+  },
+  {
+    "testfall": 19,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 3,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Stillasittande delar zon 2 med flertalet."
+  },
+  {
+    "testfall": 19,
+    "omrade": "Återhämtning",
+    "individualisering": 2,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 3,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Regelbundenhet delar zon 2 med flera. Standardtext."
+  },
+  {
+    "testfall": 19,
+    "konsekvens": 3,
+    "kommentar": "Rimligt genomförbart men väldigt svaga prioriteringar rakt igenom."
+  },
+  {
+    "testfall": 20,
+    "omrade": "Kost",
+    "individualisering": 2,
+    "prioritering": 3,
+    "tydlighet": 4,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Fibrer delar zon 2 med flera faktorer."
+  },
+  {
+    "testfall": 20,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 2,
+    "prioritering": 3,
+    "tydlighet": 4,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Mobilitet delar zon 2. Generisk formulering."
+  },
+  {
+    "testfall": 20,
+    "omrade": "Återhämtning",
+    "individualisering": 3,
+    "prioritering": 4,
+    "tydlighet": 5,
+    "genomforbarhet": 3,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Regelbundenhet unikt lägst (zon 2). Tydligt men halvtungt krav i vardagen."
+  },
+  {
+    "testfall": 20,
+    "konsekvens": 4,
+    "kommentar": "Standardiserat men logiskt och genomförbart."
+  },
+  {
+    "testfall": 21,
+    "omrade": "Kost",
+    "individualisering": 1,
+    "prioritering": 1,
+    "tydlighet": 5,
+    "genomforbarhet": 5,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Klar felprioritering. Ultraprocessat är zon 1, men Övrigt valdes ändå."
+  },
+  {
+    "testfall": 21,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 3,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Stillasittande delar zon 3."
+  },
+  {
+    "testfall": 21,
+    "omrade": "Återhämtning",
+    "individualisering": 3,
+    "prioritering": 4,
+    "tydlighet": 4,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Återhämtning unikt lägst (zon 1)."
+  },
+  {
+    "testfall": 21,
+    "konsekvens": 2,
+    "kommentar": "Missar helt på kosten där zon 1 ignorerades, vilket drar ner trovärdigheten markant."
+  },
+  {
+    "testfall": 22,
+    "omrade": "Kost",
+    "individualisering": 4,
+    "prioritering": 5,
+    "tydlighet": 5,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Delar zon 3, men valet stöttar perfekt blodsockrets stora förbättringspotential (+0.28)."
+  },
+  {
+    "testfall": 22,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 3,
+    "prioritering": 3,
+    "tydlighet": 4,
+    "genomforbarhet": 3,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Styrka delar zon 2. Något vag gällande omfång."
+  },
+  {
+    "testfall": 22,
+    "omrade": "Återhämtning",
+    "individualisering": 4,
+    "prioritering": 5,
+    "tydlighet": 5,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Nedvarvning unikt lägst (zon 1). Goda konkreta exempel."
+  },
+  {
+    "testfall": 22,
+    "konsekvens": 5,
+    "kommentar": "Väl anpassat paket där kostvanan prickar profilen snyggt."
+  },
+  {
+    "testfall": 23,
+    "omrade": "Kost",
+    "individualisering": 2,
+    "prioritering": 3,
+    "tydlighet": 4,
+    "genomforbarhet": 3,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Alkohol total delar zon 2 med max/frukt."
+  },
+  {
+    "testfall": 23,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 2,
+    "prioritering": 3,
+    "tydlighet": 4,
+    "genomforbarhet": 3,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Styrka delar zon 2. Standardtext."
+  },
+  {
+    "testfall": 23,
+    "omrade": "Återhämtning",
+    "individualisering": 3,
+    "prioritering": 4,
+    "tydlighet": 5,
+    "genomforbarhet": 3,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Regelbundenhet unikt lägst (zon 2)."
+  },
+  {
+    "testfall": 23,
+    "konsekvens": 3,
+    "kommentar": "Tre relativt tunga vanor (alkohol, styrka, sömnrutin). Kan snabbt bli för krävande."
+  },
+  {
+    "testfall": 24,
+    "omrade": "Kost",
+    "individualisering": 4,
+    "prioritering": 4,
+    "tydlighet": 5,
+    "genomforbarhet": 3,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Godis delar zon 1. Rimligt stöd mot blodsockervärdet (+0.14). Tufft från zon 1."
+  },
+  {
+    "testfall": 24,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 4,
+    "prioritering": 4,
+    "tydlighet": 5,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Steg unikt lägst (zon 2). Enkel uppdelning i vardagen."
+  },
+  {
+    "testfall": 24,
+    "omrade": "Återhämtning",
+    "individualisering": 1,
+    "prioritering": 1,
+    "tydlighet": 5,
+    "genomforbarhet": 5,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Usel prioritering. Sovmiljö ligger på zon 1, men Övrigt (mental paus) valdes istället."
+  },
+  {
+    "testfall": 24,
+    "konsekvens": 2,
+    "kommentar": "Kosten och fys är bra, men återhämtningen ignorerar det mest uppenbara problemet (zon 1)."
+  },
+  {
+    "testfall": 25,
+    "omrade": "Kost",
+    "individualisering": 4,
+    "prioritering": 5,
+    "tydlighet": 4,
+    "genomforbarhet": 3,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Fibrer unikt lägst (zon 1). Träffar rätt på den tydliga metabola obalansen. Kräver effort."
+  },
+  {
+    "testfall": 25,
+    "omrade": "Fysisk aktivitet",
+    "individualisering": 3,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 4,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Steg delar zon 2 med flertalet."
+  },
+  {
+    "testfall": 25,
+    "omrade": "Återhämtning",
+    "individualisering": 2,
+    "prioritering": 3,
+    "tydlighet": 5,
+    "genomforbarhet": 3,
+    "icke_medicinsk": "Ja",
+    "kommentar": "Regelbundenhet delar zon 1."
+  },
+  {
+    "testfall": 25,
+    "konsekvens": 4,
+    "kommentar": "Riktar in sig logiskt på rätt grundproblem för en person i tydlig metabol obalans."
+  }
+]

@@ -1,0 +1,251 @@
+[
+  {"testfall": 1, "omrade": "Kost", "individualisering": 2, "prioritering": 3, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Samma text som TF10/TF22; SSD 3 delar lägsta zon med godis/snacks/ultraprocessat, marginal 0"},
+  {"testfall": 1, "omrade": "Fysisk aktivitet", "individualisering": 3, "prioritering": 4, "tydlighet": 3, "genomforbarhet": 5, "icke_medicinsk": "Ja", "kommentar": "Zon 3-variant ankrad i vardagsaktivitet, men vilken aktivitet och hur ofta framgår inte"},
+  {"testfall": 1, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 4, "tydlighet": 3, "genomforbarhet": 2, "icke_medicinsk": "Ja", "kommentar": "Kaffe & alkohol 1 lägst (marginal 1); 'sent på dagen' odefinierat, två substansändringar från zon 1"},
+  {"testfall": 1, "konsekvens": 4, "kommentar": "Låg total belastning; dryckesbyte och alkoholtidpunkt drar åt samma håll"},
+
+  {"testfall": 2, "omrade": "Kost", "individualisering": 3, "prioritering": 3, "tydlighet": 5, "genomforbarhet": 5, "icke_medicinsk": "Ja", "kommentar": "'En näve' matchar zon 3; delar lägsta med SSD 3 och godis 3"},
+  {"testfall": 2, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 2, "tydlighet": 3, "genomforbarhet": 5, "icke_medicinsk": "Ja", "kommentar": "Identisk text som TF1/TF3; styrketräning 3 lika lågt och mer relevant"},
+  {"testfall": 2, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 3, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Regelbundenhet 2 delas med sovmiljö 2 och dagsljus 2; saknar startstöd"},
+  {"testfall": 2, "konsekvens": 4, "kommentar": "Kompletterar varandra; sömnvanan är den tunga delen"},
+
+  {"testfall": 3, "omrade": "Kost", "individualisering": 3, "prioritering": 3, "tydlighet": 5, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Zon 2-variant; snacks 2 lika lågt, marginal 0"},
+  {"testfall": 3, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 2, "tydlighet": 3, "genomforbarhet": 5, "icke_medicinsk": "Ja", "kommentar": "Samma text som TF1/TF2; kondition intensiv 3 och styrketräning 3 lika låga"},
+  {"testfall": 3, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 3, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Sovmiljö 2 lika lågt; texten återkommer i sex fall"},
+  {"testfall": 3, "konsekvens": 4, "kommentar": "Rimlig belastning, inget överlapp, ingen förstärkning"},
+
+  {"testfall": 4, "omrade": "Kost", "individualisering": 3, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "'Vid varje tillfälle … minst en enhet' är specifikt för alkohol max (zon 2, marginal 1)"},
+  {"testfall": 4, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Mobilitet 1 med marginal 3, men samma text som zon 2-fall och inget ankare"},
+  {"testfall": 4, "omrade": "Återhämtning", "individualisering": 3, "prioritering": 3, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Zon 3-variant; återhämtning 3 delar lägsta med skärmfritt och kaffe & alkohol"},
+  {"testfall": 4, "konsekvens": 4, "kommentar": "Åtskilda områden, sammantaget lätt"},
+
+  {"testfall": 5, "omrade": "Kost", "individualisering": 2, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 2, "icke_medicinsk": "Ja", "kommentar": "Snacks 1 lägst (marginal 2) men zon 2-text; zon 1 → två kvällar/vecka är stort hopp"},
+  {"testfall": 5, "omrade": "Fysisk aktivitet", "individualisering": 3, "prioritering": 3, "tydlighet": 4, "genomforbarhet": 5, "icke_medicinsk": "Ja", "kommentar": "Ankrad i 'mest regelbundna måltid'; steg 3 delar lägsta med kondition intensiv 3"},
+  {"testfall": 5, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 4, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Dagsljus 1 med marginal 3; text identisk i TF9/TF29/TF37"},
+  {"testfall": 5, "konsekvens": 4, "kommentar": "Promenaderna överlappar men förstärker steg och dagsljus; snacksmålet tyngst"},
+
+  {"testfall": 6, "omrade": "Kost", "individualisering": 2, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Snacks 2 lägst (marginal 1); standardformulering"},
+  {"testfall": 6, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 3, "tydlighet": 4, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Mobilitet 1 lägst men bara ett steg under stillasittande 2, som är mer relevant"},
+  {"testfall": 6, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Sovmiljö 1 lägst (marginal 1); samma text som zon 2-fall"},
+  {"testfall": 6, "konsekvens": 4, "kommentar": "Snacks och sovrumsrutin ligger båda på kvällen och stödjer varandra"},
+
+  {"testfall": 7, "omrade": "Kost", "individualisering": 2, "prioritering": 3, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Fem underfaktorer på 3; texten identisk i sju testfall"},
+  {"testfall": 7, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 4, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Stillasittande 1 med marginal 2; timvis brytning krävande från zon 1"},
+  {"testfall": 7, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Nedvarvning 1 lägst (marginal 1); helt ny kvällsrutin"},
+  {"testfall": 7, "konsekvens": 5, "kommentar": "Måltid, arbetsdag och kväll täcks utan överlapp"},
+
+  {"testfall": 8, "omrade": "Kost", "individualisering": 3, "prioritering": 3, "tydlighet": 5, "genomforbarhet": 5, "icke_medicinsk": "Ja", "kommentar": "Zon 3-nivå; grönsaker 3 delar lägsta med godis, snacks, alkohol max"},
+  {"testfall": 8, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 2, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Mobilitet 2 lika lågt som steg 2 och kondition intensiv 2"},
+  {"testfall": 8, "omrade": "Återhämtning", "individualisering": 1, "prioritering": 1, "tydlighet": 4, "genomforbarhet": 5, "icke_medicinsk": "Ja", "kommentar": "Nedvarvning 2 och kaffe & alkohol 2 förbigås för generisk mental paus"},
+  {"testfall": 8, "konsekvens": 3, "kommentar": "Mental paus och rörlighet utan inbördes logik; zon 2-problemet orört"},
+
+  {"testfall": 9, "omrade": "Kost", "individualisering": 3, "prioritering": 3, "tydlighet": 5, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Kvällsförberedelse ger startstöd; frukt 2 delar lägsta med alkohol max 2"},
+  {"testfall": 9, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 3, "tydlighet": 3, "genomforbarhet": 5, "icke_medicinsk": "Ja", "kommentar": "Steg, stillasittande och kondition låg alla 3; 'rörelse' ospecificerat"},
+  {"testfall": 9, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 3, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Dagsljus 2 lika lågt som kaffe & alkohol 2"},
+  {"testfall": 9, "konsekvens": 4, "kommentar": "Morgonpromenaden kan bära rörelseankaret"},
+
+  {"testfall": 10, "omrade": "Kost", "individualisering": 2, "prioritering": 3, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Fyra underfaktorer på 3; standardtext"},
+  {"testfall": 10, "omrade": "Fysisk aktivitet", "individualisering": 3, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Styrketräning 2 lägst (marginal 1); 'korta pass' saknar längd"},
+  {"testfall": 10, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 4, "tydlighet": 3, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Återhämtning 1 lägst (marginal 1); pauslängd och tidpunkt saknas"},
+  {"testfall": 10, "konsekvens": 4, "kommentar": "Åtskilda vanor med rimlig belastning"},
+
+  {"testfall": 11, "omrade": "Kost", "individualisering": 3, "prioritering": 2, "tydlighet": 4, "genomforbarhet": 5, "icke_medicinsk": "Ja", "kommentar": "Fem underfaktorer på 3; fibrer eller ultraprocessat hade gett mer"},
+  {"testfall": 11, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 4, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Kondition intensiv 2 lägst (marginal 1); samma text används för zon 1"},
+  {"testfall": 11, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 3, "tydlighet": 3, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Återhämtning 2 lika lågt som sovmiljö 2; pauser odefinierade"},
+  {"testfall": 11, "konsekvens": 4, "kommentar": "Ett intervallpass plus två lätta vanor ger rimlig belastning"},
+
+  {"testfall": 12, "omrade": "Kost", "individualisering": 2, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Alkohol total 1 lägst (marginal 1); samma text i sex fall"},
+  {"testfall": 12, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 2, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Mobilitet 2 lika lågt som stillasittande 2, som är mer relevant"},
+  {"testfall": 12, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 4, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Skärmfritt 1 med marginal 2; märkbar ändring från zon 1"},
+  {"testfall": 12, "konsekvens": 4, "kommentar": "Tydligt åtskilda områden"},
+
+  {"testfall": 13, "omrade": "Kost", "individualisering": 3, "prioritering": 3, "tydlighet": 5, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Zon 2-variant; alkohol max 2 lika lågt"},
+  {"testfall": 13, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 4, "tydlighet": 5, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Stillasittande 2 lägst (marginal 1); larmstöd"},
+  {"testfall": 13, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Nedvarvning 2 lägst (marginal 1); standardtext"},
+  {"testfall": 13, "konsekvens": 5, "kommentar": "Måltidsstart, timvisa avbrott och kvällsrutin bildar en hel dag"},
+
+  {"testfall": 14, "omrade": "Kost", "individualisering": 1, "prioritering": 1, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Snacks 1 och fibrer 2 förbigås; texten pekar på grönsaker som redan är 4"},
+  {"testfall": 14, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 2, "tydlighet": 4, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Tre underfaktorer på 1; mobilitet minst betydelsefull av dem"},
+  {"testfall": 14, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 4, "tydlighet": 3, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Återhämtning 1 lägst (marginal 1); pauslängd saknas"},
+  {"testfall": 14, "konsekvens": 3, "kommentar": "Måltidsordningen missar områdets problem; ingen inbördes logik"},
+
+  {"testfall": 15, "omrade": "Kost", "individualisering": 3, "prioritering": 2, "tydlighet": 4, "genomforbarhet": 5, "icke_medicinsk": "Ja", "kommentar": "Sex underfaktorer på 3; frukt ger minst effekt"},
+  {"testfall": 15, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 2, "tydlighet": 3, "genomforbarhet": 5, "icke_medicinsk": "Ja", "kommentar": "Mobilitet 3 lika lågt som steg 3 och kondition låg 3"},
+  {"testfall": 15, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 3, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Nedvarvning 2 lika lågt som kaffe & alkohol 2"},
+  {"testfall": 15, "konsekvens": 3, "kommentar": "Tre lågt satsade vanor sida vid sida utan förstärkning"},
+
+  {"testfall": 16, "omrade": "Kost", "individualisering": 3, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Nollmarginal mot frukt/grönsaker 3, men blodfetter +0,17 stödjer fiber"},
+  {"testfall": 16, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 4, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Kondition intensiv 1 med marginal 2; intervall från zon 1 krävande"},
+  {"testfall": 16, "omrade": "Återhämtning", "individualisering": 1, "prioritering": 1, "tydlighet": 4, "genomforbarhet": 5, "icke_medicinsk": "Ja", "kommentar": "Dagsljus 2 och nedvarvning 2 förbigås för generisk mental paus"},
+  {"testfall": 16, "konsekvens": 3, "kommentar": "Mentala pausen fristående och ersätter inget lågt"},
+
+  {"testfall": 17, "omrade": "Kost", "individualisering": 2, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Alkohol total 1 med marginal 2; standardtext"},
+  {"testfall": 17, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 4, "tydlighet": 5, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Stillasittande 2 lägst (marginal 1); litet steg med larmstöd"},
+  {"testfall": 17, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Nedvarvning 1 lägst (marginal 1)"},
+  {"testfall": 17, "konsekvens": 4, "kommentar": "Alkoholminskningen stödjer även sömnen; inget överlapp"},
+
+  {"testfall": 18, "omrade": "Kost", "individualisering": 2, "prioritering": 4, "tydlighet": 5, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Grönsaker 2 och ultraprocessat 2 lika låga; blodfetter +0,13 stödjer fiber"},
+  {"testfall": 18, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 2, "tydlighet": 3, "genomforbarhet": 5, "icke_medicinsk": "Ja", "kommentar": "Kondition intensiv 2 är enda zon 2 och förbigås"},
+  {"testfall": 18, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 3, "tydlighet": 5, "genomforbarhet": 2, "icke_medicinsk": "Ja", "kommentar": "Regelbundenhet 1 delas med nedvarvning 1; mycket krävande från zon 1"},
+  {"testfall": 18, "konsekvens": 3, "kommentar": "Rörelseankaret tillför lite; sömnvanan oproportionerligt tung"},
+
+  {"testfall": 19, "omrade": "Kost", "individualisering": 3, "prioritering": 3, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Zon 2-variant; snacks 2 och alkohol max 2 lika låga"},
+  {"testfall": 19, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 3, "tydlighet": 5, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Stillasittande 2 delar lägsta med kondition låg 2 och styrketräning 2"},
+  {"testfall": 19, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 3, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Fyra underfaktorer på 2 — valet godtyckligt"},
+  {"testfall": 19, "konsekvens": 4, "kommentar": "Tre områden, rimlig belastning, ingen dubblering"},
+
+  {"testfall": 20, "omrade": "Kost", "individualisering": 2, "prioritering": 3, "tydlighet": 5, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Fyra underfaktorer på 2; marginal 0"},
+  {"testfall": 20, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 2, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Mobilitet 2 lika lågt som stillasittande 2 och styrketräning 2"},
+  {"testfall": 20, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 4, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Regelbundenhet 2 lägst (marginal 1)"},
+  {"testfall": 20, "konsekvens": 4, "kommentar": "Kompletterande; mobilitetsvanan svagaste delen"},
+
+  {"testfall": 21, "omrade": "Kost", "individualisering": 1, "prioritering": 1, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Ultraprocessat 1 är tydligt lägst och förbigås helt"},
+  {"testfall": 21, "omrade": "Fysisk aktivitet", "individualisering": 3, "prioritering": 3, "tydlighet": 5, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Zon 3-variant matchar nivån; fem underfaktorer på 3"},
+  {"testfall": 21, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 4, "tydlighet": 3, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Återhämtning 1 lägst (marginal 1); pauslängd saknas"},
+  {"testfall": 21, "konsekvens": 2, "kommentar": "Timvis uppresning och två skärmfria pauser gör samma sak"},
+
+  {"testfall": 22, "omrade": "Kost", "individualisering": 3, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Sju underfaktorer på 3, men blodsocker +0,28 motiverar dryckesvalet"},
+  {"testfall": 22, "omrade": "Fysisk aktivitet", "individualisering": 3, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Styrka 2 delar lägsta med mobilitet 2 men är bättre vid blodsocker +0,28"},
+  {"testfall": 22, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Nedvarvning 1 med marginal 3; standardtext"},
+  {"testfall": 22, "konsekvens": 4, "kommentar": "Dryck, styrka och nedvarvning kompletterar varandra"},
+
+  {"testfall": 23, "omrade": "Kost", "individualisering": 2, "prioritering": 3, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Alkohol total 2 delar lägsta med frukt 2 och alkohol max 2"},
+  {"testfall": 23, "omrade": "Fysisk aktivitet", "individualisering": 3, "prioritering": 3, "tydlighet": 4, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Styrketräning 2 lika lågt som kondition intensiv 2"},
+  {"testfall": 23, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 4, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Regelbundenhet 2 lägst (marginal 1)"},
+  {"testfall": 23, "konsekvens": 4, "kommentar": "Alkohol, styrka och sömntider stödjer varandra"},
+
+  {"testfall": 24, "omrade": "Kost", "individualisering": 3, "prioritering": 3, "tydlighet": 4, "genomforbarhet": 2, "icke_medicinsk": "Ja", "kommentar": "Fibrer 1 lika lågt och hade varit ett tillägg; stor neddragning från zon 1"},
+  {"testfall": 24, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 4, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Steg 2 lägst (marginal 1); två promenader fem dagar/vecka är rejält"},
+  {"testfall": 24, "omrade": "Återhämtning", "individualisering": 1, "prioritering": 1, "tydlighet": 4, "genomforbarhet": 5, "icke_medicinsk": "Ja", "kommentar": "Sovmiljö 1 förbigås för generisk mental paus"},
+  {"testfall": 24, "konsekvens": 3, "kommentar": "Ojämn belastning och sovmiljö 1 lämnas orört"},
+
+  {"testfall": 25, "omrade": "Kost", "individualisering": 2, "prioritering": 5, "tydlighet": 5, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Fibrer 1 lägst och stöds av blodsocker +0,26 och blodfetter +0,22"},
+  {"testfall": 25, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 3, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Steg 2 delar lägsta med kondition låg 2 och styrketräning 2"},
+  {"testfall": 25, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 3, "tydlighet": 5, "genomforbarhet": 2, "icke_medicinsk": "Ja", "kommentar": "Skärmfritt 1 lika lågt; krävande från zon 1"},
+  {"testfall": 25, "konsekvens": 4, "kommentar": "Rimligt grundpaket över tre områden"},
+
+  {"testfall": 26, "omrade": "Kost", "individualisering": 2, "prioritering": 5, "tydlighet": 4, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Alkohol total 1 lägst och stöds av kroppsmått +0,38 och blodfetter +0,37"},
+  {"testfall": 26, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 3, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Stillasittande 1 lika lågt som kondition intensiv 1"},
+  {"testfall": 26, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Sovmiljö 2 lägst (marginal 2); mest engångsåtgärd"},
+  {"testfall": 26, "konsekvens": 4, "kommentar": "Alkohol, sittande och sovrum kompletterar varandra"},
+
+  {"testfall": 27, "omrade": "Kost", "individualisering": 2, "prioritering": 3, "tydlighet": 4, "genomforbarhet": 2, "icke_medicinsk": "Ja", "kommentar": "Frukt 1 lika lågt som snacks 1; stort hopp från zon 1"},
+  {"testfall": 27, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 2, "tydlighet": 3, "genomforbarhet": 5, "icke_medicinsk": "Ja", "kommentar": "Mobilitet 1, steg 2 och stillasittande 2 förbigås för vagt ankare"},
+  {"testfall": 27, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 3, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Nedvarvning 2 lika lågt som kaffe & alkohol 2 och återhämtning 2"},
+  {"testfall": 27, "konsekvens": 3, "kommentar": "Snackskravet tungt medan rörelseankaret är vagt"},
+
+  {"testfall": 28, "omrade": "Kost", "individualisering": 2, "prioritering": 2, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Fibrer 2, ultraprocessat 2 och alkohol 2 förbigås; ligger nära blodsocker +0,20"},
+  {"testfall": 28, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 4, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Stillasittande 1 lägst (marginal 1), passar kroppsmått +0,17"},
+  {"testfall": 28, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 3, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Tre underfaktorer på 2 — marginal 0"},
+  {"testfall": 28, "konsekvens": 3, "kommentar": "Måltidsordningen står utanför områdets låga zoner"},
+
+  {"testfall": 29, "omrade": "Kost", "individualisering": 3, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 2, "icke_medicinsk": "Ja", "kommentar": "Godis 1 lägst men fibrer 2 matchar blodfetter +0,31; krävande från zon 1"},
+  {"testfall": 29, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 4, "tydlighet": 5, "genomforbarhet": 2, "icke_medicinsk": "Ja", "kommentar": "Kondition låg 2 lägst; tre pass 20–30 min är inget mikrosteg"},
+  {"testfall": 29, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 4, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Dagsljus 2 lägst (marginal 1); standardtext"},
+  {"testfall": 29, "konsekvens": 4, "kommentar": "Promenaden kan rymma konditionspassen, men hög samlad belastning"},
+
+  {"testfall": 30, "omrade": "Kost", "individualisering": 2, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 2, "icke_medicinsk": "Ja", "kommentar": "Snacks 1 lägst (marginal 1); stort hopp från zon 1"},
+  {"testfall": 30, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 3, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Stillasittande 1 lika lågt som kondition intensiv 1"},
+  {"testfall": 30, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 3, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Nedvarvning 2 lika lågt som sovmiljö 2 och kaffe & alkohol 2"},
+  {"testfall": 30, "konsekvens": 3, "kommentar": "Tre samtidiga förändringar från låga zoner blir tungt"},
+
+  {"testfall": 31, "omrade": "Kost", "individualisering": 3, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Godis 3 enda under 4; zon 3-variant matchar nivån"},
+  {"testfall": 31, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Mobilitet 2 lägst (marginal 1); standardtext"},
+  {"testfall": 31, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 3, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Regelbundenhet 2 delas med skärmfritt 2 och dagsljus 2"},
+  {"testfall": 31, "konsekvens": 4, "kommentar": "Åtskilda vanor med låg belastning"},
+
+  {"testfall": 32, "omrade": "Kost", "individualisering": 3, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 2, "icke_medicinsk": "Ja", "kommentar": "Godis 1 lägst (marginal 1); stor neddragning från zon 1"},
+  {"testfall": 32, "omrade": "Fysisk aktivitet", "individualisering": 3, "prioritering": 4, "tydlighet": 5, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Styrketräning 3 enda under 4; 15 min hemma en gång/vecka väl avgränsat"},
+  {"testfall": 32, "omrade": "Återhämtning", "individualisering": 1, "prioritering": 1, "tydlighet": 4, "genomforbarhet": 5, "icke_medicinsk": "Ja", "kommentar": "Dagsljus 1 och nedvarvning 2 förbigås för generisk mental paus"},
+  {"testfall": 32, "konsekvens": 3, "kommentar": "Dagsljus 1 lämnas orört; delarna utan inbördes logik"},
+
+  {"testfall": 33, "omrade": "Kost", "individualisering": 3, "prioritering": 4, "tydlighet": 5, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Grönsaker 2 lägst (marginal 1); zon 2-variant"},
+  {"testfall": 33, "omrade": "Fysisk aktivitet", "individualisering": 3, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Styrketräning 2 lägst (marginal 1); passlängd oangiven"},
+  {"testfall": 33, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 3, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Nedvarvning 2 lika lågt som kaffe & alkohol 2"},
+  {"testfall": 33, "konsekvens": 4, "kommentar": "Grönsaker, styrka och nedvarvning kompletterar varandra"},
+
+  {"testfall": 34, "omrade": "Kost", "individualisering": 2, "prioritering": 4, "tydlighet": 5, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Fibrer 2 lägst (marginal 1); standardtext"},
+  {"testfall": 34, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 4, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Kondition intensiv 2 lägst (marginal 1); inget startstöd"},
+  {"testfall": 34, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 4, "tydlighet": 5, "genomforbarhet": 2, "icke_medicinsk": "Ja", "kommentar": "Regelbundenhet 1 lägst men fast sömnfönster från zon 1 är krävande"},
+  {"testfall": 34, "konsekvens": 4, "kommentar": "Hänger ihop; sömndelen är den tunga"},
+
+  {"testfall": 35, "omrade": "Kost", "individualisering": 2, "prioritering": 2, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Fibrer 2 är lägst och förbigås; texten pekar på grönsaker som är 4"},
+  {"testfall": 35, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 3, "tydlighet": 4, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Mobilitet 1 lägst men kondition låg 2 och styrka 2 mer relevanta"},
+  {"testfall": 35, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Nedvarvning 1 lägst (marginal 1)"},
+  {"testfall": 35, "konsekvens": 3, "kommentar": "Fungerar sida vid sida men utan förstärkning"},
+
+  {"testfall": 36, "omrade": "Kost", "individualisering": 3, "prioritering": 3, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Fem underfaktorer på 2; marginal 0"},
+  {"testfall": 36, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 3, "tydlighet": 3, "genomforbarhet": 5, "icke_medicinsk": "Ja", "kommentar": "Inget under 3 i området; 'rörelse' ospecificerat"},
+  {"testfall": 36, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 4, "tydlighet": 3, "genomforbarhet": 2, "icke_medicinsk": "Ja", "kommentar": "Kaffe & alkohol 1 lägst; 'sent på dagen' odefinierat, två ändringar samtidigt"},
+  {"testfall": 36, "konsekvens": 4, "kommentar": "Vattenregeln stödjer kvällens dryckesvana; låg belastning"},
+
+  {"testfall": 37, "omrade": "Kost", "individualisering": 2, "prioritering": 3, "tydlighet": 4, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Ultraprocessat 2 lika lågt som alkohol max 2; matlagning fem dagar/vecka är mer än ett mikrosteg"},
+  {"testfall": 37, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 4, "tydlighet": 5, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Stillasittande 2 lägst (marginal 1) med larmstöd"},
+  {"testfall": 37, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 4, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Dagsljus 1 lägst (marginal 1); standardtext"},
+  {"testfall": 37, "konsekvens": 4, "kommentar": "Matlagning, rörelsepauser och morgonpromenad kompletterar varandra"},
+
+  {"testfall": 38, "omrade": "Kost", "individualisering": 2, "prioritering": 3, "tydlighet": 4, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Ultraprocessat 2 delar lägsta med frukt 2, SSD 2 och alkohol max 2"},
+  {"testfall": 38, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 5, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Steg 1 lägst och stöds direkt av kroppsmått +0,60"},
+  {"testfall": 38, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 3, "tydlighet": 5, "genomforbarhet": 2, "icke_medicinsk": "Ja", "kommentar": "Regelbundenhet 1 lika lågt som sovmiljö 1 och återhämtning 1"},
+  {"testfall": 38, "konsekvens": 3, "kommentar": "Tre zon 1-faktorer i återhämtning men bara en vana; saknar logik"},
+
+  {"testfall": 39, "omrade": "Kost", "individualisering": 3, "prioritering": 4, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "SSD 2 delar lägsta med godis 2 och alkohol 2, men blodsocker +0,18 stödjer valet"},
+  {"testfall": 39, "omrade": "Fysisk aktivitet", "individualisering": 3, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Styrketräning 2 lägst (marginal 1)"},
+  {"testfall": 39, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Nedvarvning 1 lägst (marginal 1)"},
+  {"testfall": 39, "konsekvens": 4, "kommentar": "Kompletterande med rimlig belastning"},
+
+  {"testfall": 40, "omrade": "Kost", "individualisering": 2, "prioritering": 2, "tydlighet": 5, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "SSD 1, snacks 1 och alkohol 1 ligger under vald fiber 2; blodfetter +0,90 gör valet försvarbart"},
+  {"testfall": 40, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 2, "tydlighet": 5, "genomforbarhet": 2, "icke_medicinsk": "Ja", "kommentar": "Stillasittande 2 är lägst; vald kondition låg är 3 och tre pass är inget mikrosteg"},
+  {"testfall": 40, "omrade": "Återhämtning", "individualisering": 1, "prioritering": 2, "tydlighet": 4, "genomforbarhet": 5, "icke_medicinsk": "Ja", "kommentar": "Regelbundenhet 2 förbigås för generisk mental paus"},
+  {"testfall": 40, "konsekvens": 3, "kommentar": "Ojämn belastning och profilens största hävar orörda"},
+
+  {"testfall": 41, "omrade": "Kost", "individualisering": 2, "prioritering": 3, "tydlighet": 4, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Fyra underfaktorer på 2; grönsaker kunde lagts till i stället"},
+  {"testfall": 41, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 2, "tydlighet": 3, "genomforbarhet": 5, "icke_medicinsk": "Ja", "kommentar": "Fem underfaktorer på 3; mobilitet ger minst"},
+  {"testfall": 41, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 3, "tydlighet": 3, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Återhämtning 1 lika lågt som skärmfritt 1; pauslängd saknas"},
+  {"testfall": 41, "konsekvens": 3, "kommentar": "Rörlighet och pauser överlappar delvis; skärmfritt 1 orört"},
+
+  {"testfall": 42, "omrade": "Kost", "individualisering": 2, "prioritering": 2, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Sockersötad dryck 2 är områdets lägsta och förbigås"},
+  {"testfall": 42, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Mobilitet 2 lägst (marginal 1); standardtext"},
+  {"testfall": 42, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 4, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Skärmfritt 1 lägst (marginal 1)"},
+  {"testfall": 42, "konsekvens": 4, "kommentar": "Skärmfri kväll och övriga vanor passar ihop"},
+
+  {"testfall": 43, "omrade": "Kost", "individualisering": 3, "prioritering": 4, "tydlighet": 5, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Grönsaker 2 lägst (marginal 1), i linje med blodfetter +0,16"},
+  {"testfall": 43, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 4, "tydlighet": 5, "genomforbarhet": 2, "icke_medicinsk": "Ja", "kommentar": "Kondition låg 2 delar lägsta med mobilitet 2; tre pass krävande från zon 2"},
+  {"testfall": 43, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 4, "tydlighet": 3, "genomforbarhet": 2, "icke_medicinsk": "Ja", "kommentar": "Kaffe & alkohol 1 lägst; 'sent på dagen' odefinierat"},
+  {"testfall": 43, "konsekvens": 3, "kommentar": "Tre konditionspass plus substansomställning ger hög belastning"},
+
+  {"testfall": 44, "omrade": "Kost", "individualisering": 2, "prioritering": 3, "tydlighet": 4, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Ultraprocessat 2 delar lägsta med grönsaker, snacks och alkohol total"},
+  {"testfall": 44, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 3, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Steg 2 lika lågt som stillasittande 2 och styrketräning 2"},
+  {"testfall": 44, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Sovmiljö 1 lägst (marginal 1); mest engångsåtgärder"},
+  {"testfall": 44, "konsekvens": 4, "kommentar": "Rimligt grundpaket"},
+
+  {"testfall": 45, "omrade": "Kost", "individualisering": 2, "prioritering": 3, "tydlighet": 4, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Ultraprocessat 2 delar lägsta med frukt 2 och alkohol max 2"},
+  {"testfall": 45, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 1, "tydlighet": 3, "genomforbarhet": 5, "icke_medicinsk": "Ja", "kommentar": "Kondition intensiv 1 är tydligt lägst och förbigås för generiskt ankare"},
+  {"testfall": 45, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 3, "tydlighet": 5, "genomforbarhet": 2, "icke_medicinsk": "Ja", "kommentar": "Regelbundenhet 1 lika lågt som nedvarvning 1"},
+  {"testfall": 45, "konsekvens": 3, "kommentar": "Vagt rörelseankare och tung sömnvana ger ojämn helhet"},
+
+  {"testfall": 46, "omrade": "Kost", "individualisering": 3, "prioritering": 3, "tydlighet": 4, "genomforbarhet": 5, "icke_medicinsk": "Ja", "kommentar": "Zon 3-variant som byter befintligt tillfälle; snacks 3 delar lägsta med alkohol 3"},
+  {"testfall": 46, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 4, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Stillasittande 1 med marginal 2; timvis brytning från zon 1"},
+  {"testfall": 46, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Nedvarvning 2 lägst (marginal 1)"},
+  {"testfall": 46, "konsekvens": 4, "kommentar": "Kompletterande med låg belastning"},
+
+  {"testfall": 47, "omrade": "Kost", "individualisering": 2, "prioritering": 3, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Alkohol total 2 delar lägsta med alkohol max 2 och godis 2"},
+  {"testfall": 47, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Mobilitet 2 lägst (marginal 1) men områdets minst verksamma faktor"},
+  {"testfall": 47, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 4, "tydlighet": 3, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Kaffe & alkohol 2 lägst (marginal 1); 'sent på dagen' odefinierat"},
+  {"testfall": 47, "konsekvens": 2, "kommentar": "Två av tre vanor riktar sig mot alkohol"},
+
+  {"testfall": 48, "omrade": "Kost", "individualisering": 2, "prioritering": 4, "tydlighet": 4, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Alkohol total 1 lägst (marginal 1); standardtext"},
+  {"testfall": 48, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 2, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Mobilitet 2 lika lågt som kondition låg 2 och kondition intensiv 2"},
+  {"testfall": 48, "omrade": "Återhämtning", "individualisering": 1, "prioritering": 2, "tydlighet": 4, "genomforbarhet": 5, "icke_medicinsk": "Ja", "kommentar": "Kaffe & alkohol 2 är lägst och förbigås för generisk mental paus"},
+  {"testfall": 48, "konsekvens": 3, "kommentar": "Mentala pausen ersätter inget lågt; ingen inbördes logik"},
+
+  {"testfall": 49, "omrade": "Kost", "individualisering": 2, "prioritering": 1, "tydlighet": 4, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Godis 1 är enda under 3 och förbigås trots blodsocker +0,44"},
+  {"testfall": 49, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 3, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Stillasittande 2 lika lågt som kondition intensiv 2 och mobilitet 2"},
+  {"testfall": 49, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 4, "tydlighet": 3, "genomforbarhet": 4, "icke_medicinsk": "Ja", "kommentar": "Återhämtning 1 lägst (marginal 1); pauslängd saknas"},
+  {"testfall": 49, "konsekvens": 2, "kommentar": "Timvisa rörelseavbrott och två uppgiftsfria pauser gör samma sak"},
+
+  {"testfall": 50, "omrade": "Kost", "individualisering": 2, "prioritering": 5, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Grönsaker 1 lägst och stöds av alla tre faktorbidrag; samma text som zon 2-fall"},
+  {"testfall": 50, "omrade": "Fysisk aktivitet", "individualisering": 2, "prioritering": 3, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Steg 1 lika lågt som kondition låg 1"},
+  {"testfall": 50, "omrade": "Återhämtning", "individualisering": 2, "prioritering": 3, "tydlighet": 5, "genomforbarhet": 3, "icke_medicinsk": "Ja", "kommentar": "Regelbundenhet 2 delas med kaffe & alkohol 2 och återhämtning 2"},
+  {"testfall": 50, "konsekvens": 4, "kommentar": "Enkelt grundpaket med rimlig belastning för profilen"}
+]

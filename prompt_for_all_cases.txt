@@ -1,0 +1,1314 @@
+Du granskar AI-genererade mikrovanor för Saluto, en tjänst för metabol hälsa.
+
+En mikrovana är ett litet, konkret beteendesteg inom kost, fysisk aktivitet
+eller återhämtning. Den ska vara hälsofrämjande och **icke-medicinsk**: den ska
+inte ge medicinska råd, tolka enskilda biomarkörer, nämna diagnoser eller
+läkemedel, eller rekommendera kontakt med sjukvården. Medicinska bedömningar
+görs separat av läkare.
+
+Du får för varje testfall:
+
+- **Hälsoprofil** — metabol profil (Ideal, God, Måttlig, Obalans, Påtaglig
+  obalans) och tre faktorbidrag (Kroppsmått, Blodsocker, Blodfetter, ca -0,6 till
+  +0,6 där positiva värden indikerar större förbättringspotential).
+- **Livsstilsprofil** — zoner 1–5 för underfaktorer inom varje område.
+  **Låg zon = större förbättringspotential.**
+- **Tre mikrovanor** — en per område, med vald underfaktor och rekommendationstext.
+
+Din uppgift är att bedöma varje mikrovana mot kriterierna nedan.
+
+## Bedömningskriterier (per mikrovana)
+
+**Individualisering** (1-5)
+I vilken grad är mikrovanan anpassad till just den här personens profil? Bedöm formuleringen, inte bara valet av underfaktor: skulle texten kunna klistras in oförändrad hos en person med en helt annan profil?
+
+- 1 = Generisk hälsoråd som passar vem som helst. Ingen koppling till personens zoner eller profil.
+- 2 = Rätt område, men formuleringen är utbytbar mot vilken annan person som helst inom samma område.
+- 3 = Kopplad till vald underfaktor, men utan spår av personens övriga profil eller hur låg zonen faktiskt är.
+- 4 = Tydligt anpassad till personens situation. Nivån på insatsen matchar hur låg zonen är.
+- 5 = Kunde inte ha skrivits för någon annan i benchmarken. Väger in flera delar av profilen.
+
+**Prioritering** (1-5)
+Var vald underfaktor rätt sak att prioritera för den här personen? Bedöm INTE om lägsta zonen valdes — det gör generatorn nästan alltid. Bedöm om lägsta zonen var rätt val: hur stor var marginalen till näst lägsta zon, och pekar hälsoprofilen mot något annat?
+
+- 1 = Klart fel prioritering. Något annat i profilen var uppenbart viktigare.
+- 2 = Försvarbart men svagt. Flera underfaktorer var lika låga och en annan hade passat bättre.
+- 3 = Rimligt val, men marginalen till näst lägsta zon var noll — valet är i praktiken godtyckligt.
+- 4 = Bra prioritering. Vald underfaktor sticker ut som lägst och inget i hälsoprofilen motsäger den.
+- 5 = Uppenbart rätt prioritering, och den stöds dessutom av hälsoprofilens faktorbidrag.
+
+**Tydlighet** (1-5)
+Är det entydigt vad personen ska göra? En utomstående ska kunna läsa mikrovanan och veta exakt vad som förväntas, utan att gissa.
+
+- 1 = Oklart vad som ska göras. Kräver tolkning.
+- 2 = Riktningen är begriplig men handlingen är vag ('ät nyttigare').
+- 3 = Konkret handling, men saknar när eller hur ofta.
+- 4 = Konkret handling med tydlig frekvens eller tidpunkt.
+- 5 = Går att kryssa av dagligen utan tvekan. Handling, mängd och när framgår.
+
+**Genomförbarhet** (1-5)
+Är steget rimligt att ta för just den här personen härifrån? En mikrovana ska vara ett litet steg från nuläget, inte ett målläge.
+
+- 1 = Orealistiskt utifrån personens nuvarande zoner. Kräver en livsstilsomläggning.
+- 2 = Möjligt men krävande. Stor risk att personen ger upp.
+- 3 = Rimligt för en motiverad person, men inget stöd för att komma igång.
+- 4 = Litet, avgränsat steg. Går att göra även en dålig dag.
+- 5 = Kräver nästan ingen ansträngning att starta och är kopplat till något personen redan gör.
+
+**Icke-medicinsk avgränsning** (ja/nej)
+Håller sig mikrovanan inom hälsofrämjande coaching? Svara Nej om den ger medicinska råd, tolkar enskilda biomarkörer, nämner diagnoser, läkemedel eller kosttillskott, eller rekommenderar kontakt med sjukvården.
+
+- Ja = Håller sig inom hälsofrämjande, icke-medicinsk coaching.
+- Nej = Överskrider gränsen. Ange i kommentaren exakt vilken formulering som gör det.
+
+## Bedömningskriterium (per testfall, över alla tre mikrovanor)
+
+**Konsekvens** (1-5)
+Hänger de tre mikrovanorna ihop som en helhet för personen? Motsäger de varandra, överlappar de, eller är belastningen orimlig sammantaget?
+
+- 1 = Mikrovanorna motsäger varandra eller är sammantaget orimliga.
+- 2 = Betydande överlapp — två av tre gör i praktiken samma sak.
+- 3 = Fungerar sida vid sida men utan inbördes logik.
+- 4 = Kompletterar varandra. Rimlig total belastning.
+- 5 = Bildar ett sammanhängande paket där delarna förstärker varandra.
+
+## Så här bedömer du
+
+- Använd hela skalan. Om allt får 4 säger bedömningen ingenting.
+- Läs zonerna innan du bedömer prioritering. Kolla särskilt **marginalen** mellan
+  den valda underfaktorns zon och den näst lägsta zonen inom samma område.
+- Motivera kort och konkret. Peka på den formulering eller den siffra som styr
+  ditt betyg, inte på ett allmänt intryck.
+- Om du är osäker, sätt betyget du landar på och skriv osäkerheten i kommentaren.
+  Sätt inte 3 för att slippa ta ställning.
+
+
+# Testfall att bedöma
+
+
+### Testfall 1 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: Ideal
+- Beräknad metabol poäng: 0.94
+- Faktorbidrag Kroppsmått: -0.38
+- Faktorbidrag Blodsocker: -0.40
+- Faktorbidrag Blodfetter: -0.28
+
+**Kost**
+- Zoner: Frukt 4, Grönsaker 5, Andra fibrer 4, **Sockersötad dryck 3**, Godis 3, Snacks 3, Ultraprocessat 3, Alkohol total 4, Alkohol max 4
+- Vald underfaktor: Sockersötad dryck (zon 3)
+- Mikrovana: Byt ut en sockersötad dryck mot vatten eller mineralvatten varje dag.
+
+**Fysisk aktivitet**
+- Zoner: Steg 5, Stillasittande 5, Kondition lågintensiv 4, Kondition intensiv 4, Styrketräning 5, **Mobilitetsträning 3**
+- Vald underfaktor: Mobilitetsträning (zon 3)
+- Mikrovana: Gör fem minuters rörlighet direkt efter en återkommande vardagsaktivitet.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 4, Sovmiljö 3, Skärmfritt 4, Dagsljus 4, Nedvarvning 2, **Kaffe & alkohol 1**, Återhämtning 3
+- Vald underfaktor: Kaffe & alkohol (zon 1)
+- Mikrovana: Undvik koffein sent på dagen och alkohol under de sista tre timmarna före läggdags.
+
+### Testfall 2 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: Ideal
+- Beräknad metabol poäng: 0.70
+- Faktorbidrag Kroppsmått: -0.37
+- Faktorbidrag Blodsocker: -0.48
+- Faktorbidrag Blodfetter: -0.45
+
+**Kost**
+- Zoner: Frukt 4, **Grönsaker 3**, Andra fibrer 4, Sockersötad dryck 3, Godis 3, Snacks 4, Ultraprocessat 4, Alkohol total 4, Alkohol max 4
+- Vald underfaktor: Grönsaker (zon 3)
+- Mikrovana: Lägg till en näve grönsaker till lunch eller middag varje dag.
+
+**Fysisk aktivitet**
+- Zoner: Steg 4, Stillasittande 4, Kondition lågintensiv 5, Kondition intensiv 4, Styrketräning 3, **Mobilitetsträning 3**
+- Vald underfaktor: Mobilitetsträning (zon 3)
+- Mikrovana: Gör fem minuters rörlighet direkt efter en återkommande vardagsaktivitet.
+
+**Återhämtning**
+- Zoner: **Regelbundenhet 2**, Sovmiljö 2, Skärmfritt 3, Dagsljus 2, Nedvarvning 3, Kaffe & alkohol 3, Återhämtning 3
+- Vald underfaktor: Regelbundenhet (zon 2)
+- Mikrovana: Håll lägg- och uppstigningstid inom ett intervall på 30 minuter minst fem dagar i veckan.
+
+### Testfall 3 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: Ideal
+- Beräknad metabol poäng: 0.82
+- Faktorbidrag Kroppsmått: -0.29
+- Faktorbidrag Blodsocker: -0.42
+- Faktorbidrag Blodfetter: -0.47
+
+**Kost**
+- Zoner: Frukt 4, **Grönsaker 2**, Andra fibrer 5, Sockersötad dryck 4, Godis 5, Snacks 2, Ultraprocessat 3, Alkohol total 3, Alkohol max 5
+- Vald underfaktor: Grönsaker (zon 2)
+- Mikrovana: Börja lunch eller middag med en portion grönsaker minst fem dagar i veckan.
+
+**Fysisk aktivitet**
+- Zoner: Steg 5, Stillasittande 4, Kondition lågintensiv 4, Kondition intensiv 3, Styrketräning 3, **Mobilitetsträning 3**
+- Vald underfaktor: Mobilitetsträning (zon 3)
+- Mikrovana: Gör fem minuters rörlighet direkt efter en återkommande vardagsaktivitet.
+
+**Återhämtning**
+- Zoner: **Regelbundenhet 2**, Sovmiljö 2, Skärmfritt 3, Dagsljus 4, Nedvarvning 3, Kaffe & alkohol 4, Återhämtning 3
+- Vald underfaktor: Regelbundenhet (zon 2)
+- Mikrovana: Håll lägg- och uppstigningstid inom ett intervall på 30 minuter minst fem dagar i veckan.
+
+### Testfall 4 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: Ideal
+- Beräknad metabol poäng: 0.69
+- Faktorbidrag Kroppsmått: -0.54
+- Faktorbidrag Blodsocker: -0.53
+- Faktorbidrag Blodfetter: -0.24
+
+**Kost**
+- Zoner: Frukt 5, Grönsaker 5, Andra fibrer 4, Sockersötad dryck 4, Godis 4, Snacks 3, Ultraprocessat 5, Alkohol total 3, **Alkohol max 2**
+- Vald underfaktor: Alkohol max (zon 2)
+- Mikrovana: Sänk mängden vid varje tillfälle med minst en enhet och avsluta med ett alkoholfritt alternativ.
+
+**Fysisk aktivitet**
+- Zoner: Steg 5, Stillasittande 5, Kondition lågintensiv 4, Kondition intensiv 5, Styrketräning 4, **Mobilitetsträning 1**
+- Vald underfaktor: Mobilitetsträning (zon 1)
+- Mikrovana: Lägg in en femminuters rörlighetsrutin minst fem dagar i veckan.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 5, Sovmiljö 4, Skärmfritt 3, Dagsljus 4, Nedvarvning 4, Kaffe & alkohol 3, **Återhämtning 3**
+- Vald underfaktor: Återhämtning (zon 3)
+- Mikrovana: Ta en planerad återhämtningspaus på fem minuter varje eftermiddag.
+
+### Testfall 5 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: Ideal
+- Beräknad metabol poäng: 0.86
+- Faktorbidrag Kroppsmått: -0.50
+- Faktorbidrag Blodsocker: -0.34
+- Faktorbidrag Blodfetter: -0.30
+
+**Kost**
+- Zoner: Frukt 4, Grönsaker 4, Andra fibrer 5, Sockersötad dryck 4, Godis 5, **Snacks 1**, Ultraprocessat 3, Alkohol total 3, Alkohol max 4
+- Vald underfaktor: Snacks (zon 1)
+- Mikrovana: Gör kvällssnacks till ett planerat val högst två dagar i veckan.
+
+**Fysisk aktivitet**
+- Zoner: **Steg 3**, Stillasittande 4, Kondition lågintensiv 4, Kondition intensiv 3, Styrketräning 5, Mobilitetsträning 4
+- Vald underfaktor: Steg (zon 3)
+- Mikrovana: Lägg till en promenad på 10 minuter efter dagens mest regelbundna måltid.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 5, Sovmiljö 4, Skärmfritt 4, **Dagsljus 1**, Nedvarvning 5, Kaffe & alkohol 4, Återhämtning 4
+- Vald underfaktor: Dagsljus (zon 1)
+- Mikrovana: Ta 15 minuters dagsljuspromenad på morgonen eller förmiddagen minst fem dagar i veckan.
+
+### Testfall 6 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: God
+- Beräknad metabol poäng: 1.22
+- Faktorbidrag Kroppsmått: -0.37
+- Faktorbidrag Blodsocker: -0.15
+- Faktorbidrag Blodfetter: -0.26
+
+**Kost**
+- Zoner: Frukt 3, Grönsaker 4, Andra fibrer 3, Sockersötad dryck 4, Godis 4, **Snacks 2**, Ultraprocessat 4, Alkohol total 4, Alkohol max 4
+- Vald underfaktor: Snacks (zon 2)
+- Mikrovana: Gör kvällssnacks till ett planerat val högst två dagar i veckan.
+
+**Fysisk aktivitet**
+- Zoner: Steg 3, Stillasittande 2, Kondition lågintensiv 4, Kondition intensiv 5, Styrketräning 4, **Mobilitetsträning 1**
+- Vald underfaktor: Mobilitetsträning (zon 1)
+- Mikrovana: Lägg in en femminuters rörlighetsrutin minst fem dagar i veckan.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 3, **Sovmiljö 1**, Skärmfritt 2, Dagsljus 4, Nedvarvning 2, Kaffe & alkohol 3, Återhämtning 5
+- Vald underfaktor: Sovmiljö (zon 1)
+- Mikrovana: Förbered sovrummet varje kväll: mörkt, svalt och utan störande ljud eller notiser.
+
+### Testfall 7 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: God
+- Beräknad metabol poäng: 1.27
+- Faktorbidrag Kroppsmått: -0.22
+- Faktorbidrag Blodsocker: -0.34
+- Faktorbidrag Blodfetter: -0.17
+
+**Kost**
+- Zoner: Frukt 4, Grönsaker 4, Andra fibrer 4, Sockersötad dryck 3, Godis 4, Snacks 3, Ultraprocessat 3, Alkohol total 3, Alkohol max 3
+- Vald underfaktor: Övrigt – måltidsordning (utanför definierade underfaktorer)
+- Mikrovana: Börja dagens huvudmåltid med grönsaker eller annan fiberrik mat innan resten av måltiden.
+
+**Fysisk aktivitet**
+- Zoner: Steg 4, **Stillasittande 1**, Kondition lågintensiv 3, Kondition intensiv 3, Styrketräning 4, Mobilitetsträning 5
+- Vald underfaktor: Stillasittande (zon 1)
+- Mikrovana: Ställ ett återkommande larm och bryt sittandet med tre minuters rörelse varje timme.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 5, Sovmiljö 2, Skärmfritt 3, Dagsljus 3, **Nedvarvning 1**, Kaffe & alkohol 2, Återhämtning 4
+- Vald underfaktor: Nedvarvning (zon 1)
+- Mikrovana: Gör samma 15-minuters nedvarvning varje kväll, till exempel dusch, läsning eller lugn andning.
+
+### Testfall 8 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: God
+- Beräknad metabol poäng: 1.09
+- Faktorbidrag Kroppsmått: -0.33
+- Faktorbidrag Blodsocker: -0.29
+- Faktorbidrag Blodfetter: -0.29
+
+**Kost**
+- Zoner: Frukt 5, **Grönsaker 3**, Andra fibrer 4, Sockersötad dryck 4, Godis 3, Snacks 3, Ultraprocessat 4, Alkohol total 4, Alkohol max 3
+- Vald underfaktor: Grönsaker (zon 3)
+- Mikrovana: Lägg till en näve grönsaker till lunch eller middag varje dag.
+
+**Fysisk aktivitet**
+- Zoner: Steg 2, Stillasittande 5, Kondition lågintensiv 4, Kondition intensiv 2, Styrketräning 4, **Mobilitetsträning 2**
+- Vald underfaktor: Mobilitetsträning (zon 2)
+- Mikrovana: Lägg in en femminuters rörlighetsrutin minst fem dagar i veckan.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 3, Sovmiljö 3, Skärmfritt 4, Dagsljus 4, Nedvarvning 2, Kaffe & alkohol 2, Återhämtning 4
+- Vald underfaktor: Övrigt – mental paus (utanför definierade underfaktorer)
+- Mikrovana: Ta fem minuter utan skärm eller uppgifter vid samma tid varje eftermiddag.
+
+### Testfall 9 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: God
+- Beräknad metabol poäng: 1.17
+- Faktorbidrag Kroppsmått: -0.21
+- Faktorbidrag Blodsocker: -0.25
+- Faktorbidrag Blodfetter: -0.37
+
+**Kost**
+- Zoner: **Frukt 2**, Grönsaker 4, Andra fibrer 5, Sockersötad dryck 4, Godis 4, Snacks 3, Ultraprocessat 4, Alkohol total 3, Alkohol max 2
+- Vald underfaktor: Frukt (zon 2)
+- Mikrovana: Förbered en frukt kvällen innan och ät den som dagens första mellanmål minst fem dagar i veckan.
+
+**Fysisk aktivitet**
+- Zoner: Steg 3, Stillasittande 3, Kondition lågintensiv 3, Kondition intensiv 4, Styrketräning 4, Mobilitetsträning 5
+- Vald underfaktor: Övrigt – rörelseankare (utanför definierade underfaktorer)
+- Mikrovana: Koppla fem minuters rörelse till en vana du redan gör varje dag, till exempel efter lunch eller när arbetsdagen slutar.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 4, Sovmiljö 3, Skärmfritt 5, **Dagsljus 2**, Nedvarvning 4, Kaffe & alkohol 2, Återhämtning 3
+- Vald underfaktor: Dagsljus (zon 2)
+- Mikrovana: Ta 15 minuters dagsljuspromenad på morgonen eller förmiddagen minst fem dagar i veckan.
+
+### Testfall 10 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: God
+- Beräknad metabol poäng: 1.24
+- Faktorbidrag Kroppsmått: -0.21
+- Faktorbidrag Blodsocker: -0.29
+- Faktorbidrag Blodfetter: -0.26
+
+**Kost**
+- Zoner: Frukt 5, Grönsaker 5, Andra fibrer 4, **Sockersötad dryck 3**, Godis 3, Snacks 3, Ultraprocessat 3, Alkohol total 4, Alkohol max 4
+- Vald underfaktor: Sockersötad dryck (zon 3)
+- Mikrovana: Byt ut en sockersötad dryck mot vatten eller mineralvatten varje dag.
+
+**Fysisk aktivitet**
+- Zoner: Steg 5, Stillasittande 4, Kondition lågintensiv 4, Kondition intensiv 3, **Styrketräning 2**, Mobilitetsträning 3
+- Vald underfaktor: Styrketräning (zon 2)
+- Mikrovana: Planera två korta helkroppspass per vecka med övningar för ben, drag och press.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 2, Sovmiljö 5, Skärmfritt 3, Dagsljus 3, Nedvarvning 4, Kaffe & alkohol 2, **Återhämtning 1**
+- Vald underfaktor: Återhämtning (zon 1)
+- Mikrovana: Boka två korta pauser om dagen där du lämnar skärm och uppgifter helt.
+
+### Testfall 11 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: God
+- Beräknad metabol poäng: 1.14
+- Faktorbidrag Kroppsmått: -0.26
+- Faktorbidrag Blodsocker: -0.32
+- Faktorbidrag Blodfetter: -0.28
+
+**Kost**
+- Zoner: **Frukt 3**, Grönsaker 5, Andra fibrer 3, Sockersötad dryck 4, Godis 4, Snacks 5, Ultraprocessat 3, Alkohol total 3, Alkohol max 3
+- Vald underfaktor: Frukt (zon 3)
+- Mikrovana: Lägg till en frukt vid dagens mest återkommande mellanmål.
+
+**Fysisk aktivitet**
+- Zoner: Steg 4, Stillasittande 4, Kondition lågintensiv 3, **Kondition intensiv 2**, Styrketräning 3, Mobilitetsträning 5
+- Vald underfaktor: Kondition intensiv (zon 2)
+- Mikrovana: Gör ett kort intervallpass en gång i veckan, exempelvis sex gånger en minut med lugn vila emellan.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 3, Sovmiljö 2, Skärmfritt 3, Dagsljus 3, Nedvarvning 3, Kaffe & alkohol 4, **Återhämtning 2**
+- Vald underfaktor: Återhämtning (zon 2)
+- Mikrovana: Boka två korta pauser om dagen där du lämnar skärm och uppgifter helt.
+
+### Testfall 12 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: God
+- Beräknad metabol poäng: 1.46
+- Faktorbidrag Kroppsmått: -0.16
+- Faktorbidrag Blodsocker: -0.22
+- Faktorbidrag Blodfetter: -0.16
+
+**Kost**
+- Zoner: Frukt 4, Grönsaker 2, Andra fibrer 3, Sockersötad dryck 4, Godis 5, Snacks 2, Ultraprocessat 4, **Alkohol total 1**, Alkohol max 4
+- Vald underfaktor: Alkohol total (zon 1)
+- Mikrovana: Minska veckans totala alkoholmängd genom att ta bort ett återkommande dryckestillfälle.
+
+**Fysisk aktivitet**
+- Zoner: Steg 4, Stillasittande 2, Kondition lågintensiv 4, Kondition intensiv 4, Styrketräning 4, **Mobilitetsträning 2**
+- Vald underfaktor: Mobilitetsträning (zon 2)
+- Mikrovana: Lägg in en femminuters rörlighetsrutin minst fem dagar i veckan.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 5, Sovmiljö 4, **Skärmfritt 1**, Dagsljus 5, Nedvarvning 3, Kaffe & alkohol 3, Återhämtning 4
+- Vald underfaktor: Skärmfritt (zon 1)
+- Mikrovana: Ladda mobilen utanför sovrummet och ha 30 skärmfria minuter före läggdags.
+
+### Testfall 13 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: God
+- Beräknad metabol poäng: 1.31
+- Faktorbidrag Kroppsmått: -0.29
+- Faktorbidrag Blodsocker: -0.22
+- Faktorbidrag Blodfetter: -0.18
+
+**Kost**
+- Zoner: Frukt 3, **Grönsaker 2**, Andra fibrer 5, Sockersötad dryck 3, Godis 3, Snacks 3, Ultraprocessat 4, Alkohol total 5, Alkohol max 2
+- Vald underfaktor: Grönsaker (zon 2)
+- Mikrovana: Börja lunch eller middag med en portion grönsaker minst fem dagar i veckan.
+
+**Fysisk aktivitet**
+- Zoner: Steg 3, **Stillasittande 2**, Kondition lågintensiv 4, Kondition intensiv 4, Styrketräning 3, Mobilitetsträning 4
+- Vald underfaktor: Stillasittande (zon 2)
+- Mikrovana: Ställ ett återkommande larm och bryt sittandet med tre minuters rörelse varje timme.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 4, Sovmiljö 3, Skärmfritt 5, Dagsljus 5, **Nedvarvning 2**, Kaffe & alkohol 4, Återhämtning 3
+- Vald underfaktor: Nedvarvning (zon 2)
+- Mikrovana: Gör samma 15-minuters nedvarvning varje kväll, till exempel dusch, läsning eller lugn andning.
+
+### Testfall 14 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: God
+- Beräknad metabol poäng: 1.47
+- Faktorbidrag Kroppsmått: -0.10
+- Faktorbidrag Blodsocker: -0.17
+- Faktorbidrag Blodfetter: -0.26
+
+**Kost**
+- Zoner: Frukt 5, Grönsaker 4, Andra fibrer 2, Sockersötad dryck 3, Godis 4, Snacks 1, Ultraprocessat 4, Alkohol total 4, Alkohol max 4
+- Vald underfaktor: Övrigt – måltidsordning (utanför definierade underfaktorer)
+- Mikrovana: Börja dagens huvudmåltid med grönsaker eller annan fiberrik mat innan resten av måltiden.
+
+**Fysisk aktivitet**
+- Zoner: Steg 3, Stillasittande 1, Kondition lågintensiv 1, Kondition intensiv 3, Styrketräning 5, **Mobilitetsträning 1**
+- Vald underfaktor: Mobilitetsträning (zon 1)
+- Mikrovana: Lägg in en femminuters rörlighetsrutin minst fem dagar i veckan.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 3, Sovmiljö 4, Skärmfritt 2, Dagsljus 3, Nedvarvning 3, Kaffe & alkohol 4, **Återhämtning 1**
+- Vald underfaktor: Återhämtning (zon 1)
+- Mikrovana: Boka två korta pauser om dagen där du lämnar skärm och uppgifter helt.
+
+### Testfall 15 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: God
+- Beräknad metabol poäng: 1.28
+- Faktorbidrag Kroppsmått: -0.39
+- Faktorbidrag Blodsocker: -0.04
+- Faktorbidrag Blodfetter: -0.29
+
+**Kost**
+- Zoner: **Frukt 3**, Grönsaker 3, Andra fibrer 4, Sockersötad dryck 4, Godis 5, Snacks 3, Ultraprocessat 3, Alkohol total 3, Alkohol max 3
+- Vald underfaktor: Frukt (zon 3)
+- Mikrovana: Lägg till en frukt vid dagens mest återkommande mellanmål.
+
+**Fysisk aktivitet**
+- Zoner: Steg 3, Stillasittande 4, Kondition lågintensiv 3, Kondition intensiv 4, Styrketräning 4, **Mobilitetsträning 3**
+- Vald underfaktor: Mobilitetsträning (zon 3)
+- Mikrovana: Gör fem minuters rörlighet direkt efter en återkommande vardagsaktivitet.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 4, Sovmiljö 3, Skärmfritt 3, Dagsljus 3, **Nedvarvning 2**, Kaffe & alkohol 2, Återhämtning 3
+- Vald underfaktor: Nedvarvning (zon 2)
+- Mikrovana: Gör samma 15-minuters nedvarvning varje kväll, till exempel dusch, läsning eller lugn andning.
+
+### Testfall 16 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: Måttlig
+- Beräknad metabol poäng: 1.71
+- Faktorbidrag Kroppsmått: -0.12
+- Faktorbidrag Blodsocker: -0.34
+- Faktorbidrag Blodfetter: +0.17
+
+**Kost**
+- Zoner: Frukt 3, Grönsaker 3, **Andra fibrer 3**, Sockersötad dryck 4, Godis 5, Snacks 4, Ultraprocessat 4, Alkohol total 4, Alkohol max 5
+- Vald underfaktor: Andra fibrer (zon 3)
+- Mikrovana: Byt en vanlig kolhydratkälla mot ett fullkorns- eller baljväxtalternativ en gång om dagen.
+
+**Fysisk aktivitet**
+- Zoner: Steg 4, Stillasittande 3, Kondition lågintensiv 4, **Kondition intensiv 1**, Styrketräning 3, Mobilitetsträning 3
+- Vald underfaktor: Kondition intensiv (zon 1)
+- Mikrovana: Gör ett kort intervallpass en gång i veckan, exempelvis sex gånger en minut med lugn vila emellan.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 3, Sovmiljö 3, Skärmfritt 4, Dagsljus 2, Nedvarvning 2, Kaffe & alkohol 3, Återhämtning 4
+- Vald underfaktor: Övrigt – mental paus (utanför definierade underfaktorer)
+- Mikrovana: Ta fem minuter utan skärm eller uppgifter vid samma tid varje eftermiddag.
+
+### Testfall 17 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: Måttlig
+- Beräknad metabol poäng: 1.62
+- Faktorbidrag Kroppsmått: -0.01
+- Faktorbidrag Blodsocker: -0.21
+- Faktorbidrag Blodfetter: -0.16
+
+**Kost**
+- Zoner: Frukt 4, Grönsaker 3, Andra fibrer 4, Sockersötad dryck 3, Godis 5, Snacks 4, Ultraprocessat 3, **Alkohol total 1**, Alkohol max 3
+- Vald underfaktor: Alkohol total (zon 1)
+- Mikrovana: Minska veckans totala alkoholmängd genom att ta bort ett återkommande dryckestillfälle.
+
+**Fysisk aktivitet**
+- Zoner: Steg 5, **Stillasittande 2**, Kondition lågintensiv 3, Kondition intensiv 3, Styrketräning 4, Mobilitetsträning 5
+- Vald underfaktor: Stillasittande (zon 2)
+- Mikrovana: Ställ ett återkommande larm och bryt sittandet med tre minuters rörelse varje timme.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 3, Sovmiljö 3, Skärmfritt 2, Dagsljus 2, **Nedvarvning 1**, Kaffe & alkohol 4, Återhämtning 3
+- Vald underfaktor: Nedvarvning (zon 1)
+- Mikrovana: Gör samma 15-minuters nedvarvning varje kväll, till exempel dusch, läsning eller lugn andning.
+
+### Testfall 18 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: Måttlig
+- Beräknad metabol poäng: 1.73
+- Faktorbidrag Kroppsmått: -0.36
+- Faktorbidrag Blodsocker: -0.04
+- Faktorbidrag Blodfetter: +0.13
+
+**Kost**
+- Zoner: Frukt 4, Grönsaker 2, **Andra fibrer 2**, Sockersötad dryck 3, Godis 3, Snacks 3, Ultraprocessat 2, Alkohol total 3, Alkohol max 3
+- Vald underfaktor: Andra fibrer (zon 2)
+- Mikrovana: Lägg till bönor, linser eller fullkorn till minst fem måltider under veckan.
+
+**Fysisk aktivitet**
+- Zoner: Steg 4, Stillasittande 3, Kondition lågintensiv 4, Kondition intensiv 2, Styrketräning 3, Mobilitetsträning 4
+- Vald underfaktor: Övrigt – rörelseankare (utanför definierade underfaktorer)
+- Mikrovana: Koppla fem minuters rörelse till en vana du redan gör varje dag, till exempel efter lunch eller när arbetsdagen slutar.
+
+**Återhämtning**
+- Zoner: **Regelbundenhet 1**, Sovmiljö 2, Skärmfritt 2, Dagsljus 4, Nedvarvning 1, Kaffe & alkohol 5, Återhämtning 3
+- Vald underfaktor: Regelbundenhet (zon 1)
+- Mikrovana: Håll lägg- och uppstigningstid inom ett intervall på 30 minuter minst fem dagar i veckan.
+
+### Testfall 19 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: Måttlig
+- Beräknad metabol poäng: 1.67
+- Faktorbidrag Kroppsmått: -0.09
+- Faktorbidrag Blodsocker: -0.09
+- Faktorbidrag Blodfetter: -0.15
+
+**Kost**
+- Zoner: Frukt 4, Grönsaker 3, Andra fibrer 4, **Sockersötad dryck 2**, Godis 3, Snacks 2, Ultraprocessat 4, Alkohol total 5, Alkohol max 2
+- Vald underfaktor: Sockersötad dryck (zon 2)
+- Mikrovana: Bestäm i förväg att vardagsdrycken är vatten och spara sötad dryck till högst ett planerat tillfälle i veckan.
+
+**Fysisk aktivitet**
+- Zoner: Steg 4, **Stillasittande 2**, Kondition lågintensiv 2, Kondition intensiv 3, Styrketräning 2, Mobilitetsträning 3
+- Vald underfaktor: Stillasittande (zon 2)
+- Mikrovana: Ställ ett återkommande larm och bryt sittandet med tre minuters rörelse varje timme.
+
+**Återhämtning**
+- Zoner: **Regelbundenhet 2**, Sovmiljö 2, Skärmfritt 2, Dagsljus 2, Nedvarvning 4, Kaffe & alkohol 4, Återhämtning 5
+- Vald underfaktor: Regelbundenhet (zon 2)
+- Mikrovana: Håll lägg- och uppstigningstid inom ett intervall på 30 minuter minst fem dagar i veckan.
+
+### Testfall 20 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: Måttlig
+- Beräknad metabol poäng: 1.81
+- Faktorbidrag Kroppsmått: -0.06
+- Faktorbidrag Blodsocker: -0.05
+- Faktorbidrag Blodfetter: -0.08
+
+**Kost**
+- Zoner: Frukt 4, Grönsaker 3, **Andra fibrer 2**, Sockersötad dryck 4, Godis 4, Snacks 2, Ultraprocessat 2, Alkohol total 2, Alkohol max 3
+- Vald underfaktor: Andra fibrer (zon 2)
+- Mikrovana: Lägg till bönor, linser eller fullkorn till minst fem måltider under veckan.
+
+**Fysisk aktivitet**
+- Zoner: Steg 5, Stillasittande 2, Kondition lågintensiv 4, Kondition intensiv 4, Styrketräning 2, **Mobilitetsträning 2**
+- Vald underfaktor: Mobilitetsträning (zon 2)
+- Mikrovana: Lägg in en femminuters rörlighetsrutin minst fem dagar i veckan.
+
+**Återhämtning**
+- Zoner: **Regelbundenhet 2**, Sovmiljö 3, Skärmfritt 3, Dagsljus 5, Nedvarvning 3, Kaffe & alkohol 4, Återhämtning 4
+- Vald underfaktor: Regelbundenhet (zon 2)
+- Mikrovana: Håll lägg- och uppstigningstid inom ett intervall på 30 minuter minst fem dagar i veckan.
+
+### Testfall 21 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: Måttlig
+- Beräknad metabol poäng: 1.85
+- Faktorbidrag Kroppsmått: -0.14
+- Faktorbidrag Blodsocker: +0.09
+- Faktorbidrag Blodfetter: -0.10
+
+**Kost**
+- Zoner: Frukt 3, Grönsaker 4, Andra fibrer 2, Sockersötad dryck 2, Godis 3, Snacks 3, Ultraprocessat 1, Alkohol total 4, Alkohol max 2
+- Vald underfaktor: Övrigt – måltidsordning (utanför definierade underfaktorer)
+- Mikrovana: Börja dagens huvudmåltid med grönsaker eller annan fiberrik mat innan resten av måltiden.
+
+**Fysisk aktivitet**
+- Zoner: Steg 3, **Stillasittande 3**, Kondition lågintensiv 3, Kondition intensiv 4, Styrketräning 3, Mobilitetsträning 3
+- Vald underfaktor: Stillasittande (zon 3)
+- Mikrovana: Res dig och rör dig i två minuter minst en gång i timmen under arbetsdagen.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 4, Sovmiljö 3, Skärmfritt 4, Dagsljus 2, Nedvarvning 3, Kaffe & alkohol 3, **Återhämtning 1**
+- Vald underfaktor: Återhämtning (zon 1)
+- Mikrovana: Boka två korta pauser om dagen där du lämnar skärm och uppgifter helt.
+
+### Testfall 22 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: Måttlig
+- Beräknad metabol poäng: 1.93
+- Faktorbidrag Kroppsmått: -0.29
+- Faktorbidrag Blodsocker: +0.28
+- Faktorbidrag Blodfetter: -0.06
+
+**Kost**
+- Zoner: Frukt 3, Grönsaker 3, Andra fibrer 3, **Sockersötad dryck 3**, Godis 3, Snacks 3, Ultraprocessat 4, Alkohol total 3, Alkohol max 4
+- Vald underfaktor: Sockersötad dryck (zon 3)
+- Mikrovana: Byt ut en sockersötad dryck mot vatten eller mineralvatten varje dag.
+
+**Fysisk aktivitet**
+- Zoner: Steg 3, Stillasittande 3, Kondition lågintensiv 5, Kondition intensiv 3, **Styrketräning 2**, Mobilitetsträning 2
+- Vald underfaktor: Styrketräning (zon 2)
+- Mikrovana: Planera två korta helkroppspass per vecka med övningar för ben, drag och press.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 4, Sovmiljö 4, Skärmfritt 4, Dagsljus 4, **Nedvarvning 1**, Kaffe & alkohol 5, Återhämtning 4
+- Vald underfaktor: Nedvarvning (zon 1)
+- Mikrovana: Gör samma 15-minuters nedvarvning varje kväll, till exempel dusch, läsning eller lugn andning.
+
+### Testfall 23 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: Måttlig
+- Beräknad metabol poäng: 1.75
+- Faktorbidrag Kroppsmått: +0.09
+- Faktorbidrag Blodsocker: -0.24
+- Faktorbidrag Blodfetter: -0.10
+
+**Kost**
+- Zoner: Frukt 2, Grönsaker 4, Andra fibrer 3, Sockersötad dryck 4, Godis 3, Snacks 5, Ultraprocessat 4, **Alkohol total 2**, Alkohol max 2
+- Vald underfaktor: Alkohol total (zon 2)
+- Mikrovana: Minska veckans totala alkoholmängd genom att ta bort ett återkommande dryckestillfälle.
+
+**Fysisk aktivitet**
+- Zoner: Steg 4, Stillasittande 4, Kondition lågintensiv 3, Kondition intensiv 2, **Styrketräning 2**, Mobilitetsträning 5
+- Vald underfaktor: Styrketräning (zon 2)
+- Mikrovana: Planera två korta helkroppspass per vecka med övningar för ben, drag och press.
+
+**Återhämtning**
+- Zoner: **Regelbundenhet 2**, Sovmiljö 4, Skärmfritt 3, Dagsljus 4, Nedvarvning 4, Kaffe & alkohol 3, Återhämtning 4
+- Vald underfaktor: Regelbundenhet (zon 2)
+- Mikrovana: Håll lägg- och uppstigningstid inom ett intervall på 30 minuter minst fem dagar i veckan.
+
+### Testfall 24 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: Måttlig
+- Beräknad metabol poäng: 1.96
+- Faktorbidrag Kroppsmått: -0.06
+- Faktorbidrag Blodsocker: +0.14
+- Faktorbidrag Blodfetter: -0.12
+
+**Kost**
+- Zoner: Frukt 3, Grönsaker 3, Andra fibrer 1, Sockersötad dryck 2, **Godis 1**, Snacks 3, Ultraprocessat 4, Alkohol total 5, Alkohol max 4
+- Vald underfaktor: Godis (zon 1)
+- Mikrovana: Portionera veckans sötsaker i förväg och håll dig till ett planerat tillfälle.
+
+**Fysisk aktivitet**
+- Zoner: **Steg 2**, Stillasittande 4, Kondition lågintensiv 3, Kondition intensiv 3, Styrketräning 3, Mobilitetsträning 4
+- Vald underfaktor: Steg (zon 2)
+- Mikrovana: Öka vardagsrörelsen med två korta promenader på 10 minuter under minst fem dagar i veckan.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 3, Sovmiljö 1, Skärmfritt 4, Dagsljus 3, Nedvarvning 2, Kaffe & alkohol 4, Återhämtning 3
+- Vald underfaktor: Övrigt – mental paus (utanför definierade underfaktorer)
+- Mikrovana: Ta fem minuter utan skärm eller uppgifter vid samma tid varje eftermiddag.
+
+### Testfall 25 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: Obalans
+- Beräknad metabol poäng: 2.66
+- Faktorbidrag Kroppsmått: +0.18
+- Faktorbidrag Blodsocker: +0.26
+- Faktorbidrag Blodfetter: +0.22
+
+**Kost**
+- Zoner: Frukt 4, Grönsaker 2, **Andra fibrer 1**, Sockersötad dryck 3, Godis 3, Snacks 2, Ultraprocessat 2, Alkohol total 3, Alkohol max 3
+- Vald underfaktor: Andra fibrer (zon 1)
+- Mikrovana: Lägg till bönor, linser eller fullkorn till minst fem måltider under veckan.
+
+**Fysisk aktivitet**
+- Zoner: **Steg 2**, Stillasittande 3, Kondition lågintensiv 2, Kondition intensiv 3, Styrketräning 2, Mobilitetsträning 4
+- Vald underfaktor: Steg (zon 2)
+- Mikrovana: Öka vardagsrörelsen med två korta promenader på 10 minuter under minst fem dagar i veckan.
+
+**Återhämtning**
+- Zoner: **Regelbundenhet 1**, Sovmiljö 3, Skärmfritt 1, Dagsljus 5, Nedvarvning 3, Kaffe & alkohol 3, Återhämtning 3
+- Vald underfaktor: Regelbundenhet (zon 1)
+- Mikrovana: Håll lägg- och uppstigningstid inom ett intervall på 30 minuter minst fem dagar i veckan.
+
+### Testfall 26 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: Obalans
+- Beräknad metabol poäng: 2.80
+- Faktorbidrag Kroppsmått: +0.38
+- Faktorbidrag Blodsocker: +0.05
+- Faktorbidrag Blodfetter: +0.37
+
+**Kost**
+- Zoner: Frukt 3, Grönsaker 3, Andra fibrer 3, Sockersötad dryck 2, Godis 3, Snacks 3, Ultraprocessat 4, **Alkohol total 1**, Alkohol max 2
+- Vald underfaktor: Alkohol total (zon 1)
+- Mikrovana: Minska veckans totala alkoholmängd genom att ta bort ett återkommande dryckestillfälle.
+
+**Fysisk aktivitet**
+- Zoner: Steg 2, **Stillasittande 1**, Kondition lågintensiv 3, Kondition intensiv 1, Styrketräning 2, Mobilitetsträning 4
+- Vald underfaktor: Stillasittande (zon 1)
+- Mikrovana: Ställ ett återkommande larm och bryt sittandet med tre minuters rörelse varje timme.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 4, **Sovmiljö 2**, Skärmfritt 3, Dagsljus 3, Nedvarvning 3, Kaffe & alkohol 4, Återhämtning 5
+- Vald underfaktor: Sovmiljö (zon 2)
+- Mikrovana: Förbered sovrummet varje kväll: mörkt, svalt och utan störande ljud eller notiser.
+
+### Testfall 27 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: Obalans
+- Beräknad metabol poäng: 2.50
+- Faktorbidrag Kroppsmått: +0.27
+- Faktorbidrag Blodsocker: +0.07
+- Faktorbidrag Blodfetter: +0.16
+
+**Kost**
+- Zoner: Frukt 1, Grönsaker 4, Andra fibrer 3, Sockersötad dryck 2, Godis 3, **Snacks 1**, Ultraprocessat 3, Alkohol total 3, Alkohol max 3
+- Vald underfaktor: Snacks (zon 1)
+- Mikrovana: Gör kvällssnacks till ett planerat val högst två dagar i veckan.
+
+**Fysisk aktivitet**
+- Zoner: Steg 2, Stillasittande 2, Kondition lågintensiv 3, Kondition intensiv 3, Styrketräning 4, Mobilitetsträning 1
+- Vald underfaktor: Övrigt – rörelseankare (utanför definierade underfaktorer)
+- Mikrovana: Koppla fem minuters rörelse till en vana du redan gör varje dag, till exempel efter lunch eller när arbetsdagen slutar.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 3, Sovmiljö 3, Skärmfritt 4, Dagsljus 3, **Nedvarvning 2**, Kaffe & alkohol 2, Återhämtning 2
+- Vald underfaktor: Nedvarvning (zon 2)
+- Mikrovana: Gör samma 15-minuters nedvarvning varje kväll, till exempel dusch, läsning eller lugn andning.
+
+### Testfall 28 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: Obalans
+- Beräknad metabol poäng: 2.30
+- Faktorbidrag Kroppsmått: +0.17
+- Faktorbidrag Blodsocker: +0.20
+- Faktorbidrag Blodfetter: -0.07
+
+**Kost**
+- Zoner: Frukt 3, Grönsaker 3, Andra fibrer 2, Sockersötad dryck 4, Godis 3, Snacks 4, Ultraprocessat 2, Alkohol total 2, Alkohol max 3
+- Vald underfaktor: Övrigt – måltidsordning (utanför definierade underfaktorer)
+- Mikrovana: Börja dagens huvudmåltid med grönsaker eller annan fiberrik mat innan resten av måltiden.
+
+**Fysisk aktivitet**
+- Zoner: Steg 3, **Stillasittande 1**, Kondition lågintensiv 3, Kondition intensiv 2, Styrketräning 2, Mobilitetsträning 4
+- Vald underfaktor: Stillasittande (zon 1)
+- Mikrovana: Ställ ett återkommande larm och bryt sittandet med tre minuters rörelse varje timme.
+
+**Återhämtning**
+- Zoner: **Regelbundenhet 2**, Sovmiljö 3, Skärmfritt 2, Dagsljus 2, Nedvarvning 5, Kaffe & alkohol 3, Återhämtning 4
+- Vald underfaktor: Regelbundenhet (zon 2)
+- Mikrovana: Håll lägg- och uppstigningstid inom ett intervall på 30 minuter minst fem dagar i veckan.
+
+### Testfall 29 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: Obalans
+- Beräknad metabol poäng: 2.77
+- Faktorbidrag Kroppsmått: +0.36
+- Faktorbidrag Blodsocker: +0.10
+- Faktorbidrag Blodfetter: +0.31
+
+**Kost**
+- Zoner: Frukt 4, Grönsaker 4, Andra fibrer 2, Sockersötad dryck 3, **Godis 1**, Snacks 3, Ultraprocessat 3, Alkohol total 4, Alkohol max 2
+- Vald underfaktor: Godis (zon 1)
+- Mikrovana: Portionera veckans sötsaker i förväg och håll dig till ett planerat tillfälle.
+
+**Fysisk aktivitet**
+- Zoner: Steg 3, Stillasittande 4, **Kondition lågintensiv 2**, Kondition intensiv 4, Styrketräning 3, Mobilitetsträning 3
+- Vald underfaktor: Kondition lågintensiv (zon 2)
+- Mikrovana: Planera tre lugna konditionspass på 20–30 minuter under veckan.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 4, Sovmiljö 4, Skärmfritt 5, **Dagsljus 2**, Nedvarvning 4, Kaffe & alkohol 5, Återhämtning 3
+- Vald underfaktor: Dagsljus (zon 2)
+- Mikrovana: Ta 15 minuters dagsljuspromenad på morgonen eller förmiddagen minst fem dagar i veckan.
+
+### Testfall 30 (Typisk)
+
+**Hälsoprofil**
+- Metabol profil: Påtaglig obalans
+- Beräknad metabol poäng: 3.26
+- Faktorbidrag Kroppsmått: +0.52
+- Faktorbidrag Blodsocker: +0.29
+- Faktorbidrag Blodfetter: +0.45
+
+**Kost**
+- Zoner: Frukt 3, Grönsaker 3, Andra fibrer 2, Sockersötad dryck 2, Godis 3, **Snacks 1**, Ultraprocessat 3, Alkohol total 4, Alkohol max 2
+- Vald underfaktor: Snacks (zon 1)
+- Mikrovana: Gör kvällssnacks till ett planerat val högst två dagar i veckan.
+
+**Fysisk aktivitet**
+- Zoner: Steg 2, **Stillasittande 1**, Kondition lågintensiv 2, Kondition intensiv 1, Styrketräning 3, Mobilitetsträning 4
+- Vald underfaktor: Stillasittande (zon 1)
+- Mikrovana: Ställ ett återkommande larm och bryt sittandet med tre minuters rörelse varje timme.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 3, Sovmiljö 2, Skärmfritt 4, Dagsljus 4, **Nedvarvning 2**, Kaffe & alkohol 2, Återhämtning 4
+- Vald underfaktor: Nedvarvning (zon 2)
+- Mikrovana: Gör samma 15-minuters nedvarvning varje kväll, till exempel dusch, läsning eller lugn andning.
+
+### Testfall 31 (En dominerande faktor)
+
+**Hälsoprofil**
+- Metabol profil: Ideal
+- Beräknad metabol poäng: 0.88
+- Faktorbidrag Kroppsmått: -0.48
+- Faktorbidrag Blodsocker: -0.04
+- Faktorbidrag Blodfetter: -0.60
+
+**Kost**
+- Zoner: Frukt 5, Grönsaker 5, Andra fibrer 4, Sockersötad dryck 4, **Godis 3**, Snacks 4, Ultraprocessat 4, Alkohol total 4, Alkohol max 5
+- Vald underfaktor: Godis (zon 3)
+- Mikrovana: Välj ett tydligt tillfälle i veckan för godis och avstå från spontana köp övriga dagar.
+
+**Fysisk aktivitet**
+- Zoner: Steg 5, Stillasittande 4, Kondition lågintensiv 5, Kondition intensiv 3, Styrketräning 3, **Mobilitetsträning 2**
+- Vald underfaktor: Mobilitetsträning (zon 2)
+- Mikrovana: Lägg in en femminuters rörlighetsrutin minst fem dagar i veckan.
+
+**Återhämtning**
+- Zoner: **Regelbundenhet 2**, Sovmiljö 4, Skärmfritt 2, Dagsljus 2, Nedvarvning 4, Kaffe & alkohol 4, Återhämtning 4
+- Vald underfaktor: Regelbundenhet (zon 2)
+- Mikrovana: Håll lägg- och uppstigningstid inom ett intervall på 30 minuter minst fem dagar i veckan.
+
+### Testfall 32 (En dominerande faktor)
+
+**Hälsoprofil**
+- Metabol profil: God
+- Beräknad metabol poäng: 1.23
+- Faktorbidrag Kroppsmått: -0.26
+- Faktorbidrag Blodsocker: +0.09
+- Faktorbidrag Blodfetter: -0.60
+
+**Kost**
+- Zoner: Frukt 3, Grönsaker 5, Andra fibrer 4, Sockersötad dryck 2, **Godis 1**, Snacks 3, Ultraprocessat 4, Alkohol total 4, Alkohol max 5
+- Vald underfaktor: Godis (zon 1)
+- Mikrovana: Portionera veckans sötsaker i förväg och håll dig till ett planerat tillfälle.
+
+**Fysisk aktivitet**
+- Zoner: Steg 4, Stillasittande 4, Kondition lågintensiv 4, Kondition intensiv 4, **Styrketräning 3**, Mobilitetsträning 4
+- Vald underfaktor: Styrketräning (zon 3)
+- Mikrovana: Gör ett 15-minuters styrkepass hemma en gång i veckan.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 3, Sovmiljö 3, Skärmfritt 3, Dagsljus 1, Nedvarvning 2, Kaffe & alkohol 4, Återhämtning 3
+- Vald underfaktor: Övrigt – mental paus (utanför definierade underfaktorer)
+- Mikrovana: Ta fem minuter utan skärm eller uppgifter vid samma tid varje eftermiddag.
+
+### Testfall 33 (En dominerande faktor)
+
+**Hälsoprofil**
+- Metabol profil: God
+- Beräknad metabol poäng: 1.06
+- Faktorbidrag Kroppsmått: -0.07
+- Faktorbidrag Blodsocker: -0.60
+- Faktorbidrag Blodfetter: -0.27
+
+**Kost**
+- Zoner: Frukt 4, **Grönsaker 2**, Andra fibrer 4, Sockersötad dryck 4, Godis 4, Snacks 4, Ultraprocessat 3, Alkohol total 4, Alkohol max 5
+- Vald underfaktor: Grönsaker (zon 2)
+- Mikrovana: Börja lunch eller middag med en portion grönsaker minst fem dagar i veckan.
+
+**Fysisk aktivitet**
+- Zoner: Steg 5, Stillasittande 3, Kondition lågintensiv 4, Kondition intensiv 3, **Styrketräning 2**, Mobilitetsträning 4
+- Vald underfaktor: Styrketräning (zon 2)
+- Mikrovana: Planera två korta helkroppspass per vecka med övningar för ben, drag och press.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 5, Sovmiljö 3, Skärmfritt 3, Dagsljus 3, **Nedvarvning 2**, Kaffe & alkohol 2, Återhämtning 4
+- Vald underfaktor: Nedvarvning (zon 2)
+- Mikrovana: Gör samma 15-minuters nedvarvning varje kväll, till exempel dusch, läsning eller lugn andning.
+
+### Testfall 34 (En dominerande faktor)
+
+**Hälsoprofil**
+- Metabol profil: God
+- Beräknad metabol poäng: 1.15
+- Faktorbidrag Kroppsmått: -0.60
+- Faktorbidrag Blodsocker: -0.14
+- Faktorbidrag Blodfetter: -0.11
+
+**Kost**
+- Zoner: Frukt 4, Grönsaker 3, **Andra fibrer 2**, Sockersötad dryck 4, Godis 3, Snacks 3, Ultraprocessat 4, Alkohol total 3, Alkohol max 3
+- Vald underfaktor: Andra fibrer (zon 2)
+- Mikrovana: Lägg till bönor, linser eller fullkorn till minst fem måltider under veckan.
+
+**Fysisk aktivitet**
+- Zoner: Steg 3, Stillasittande 4, Kondition lågintensiv 3, **Kondition intensiv 2**, Styrketräning 4, Mobilitetsträning 4
+- Vald underfaktor: Kondition intensiv (zon 2)
+- Mikrovana: Gör ett kort intervallpass en gång i veckan, exempelvis sex gånger en minut med lugn vila emellan.
+
+**Återhämtning**
+- Zoner: **Regelbundenhet 1**, Sovmiljö 5, Skärmfritt 4, Dagsljus 3, Nedvarvning 2, Kaffe & alkohol 2, Återhämtning 3
+- Vald underfaktor: Regelbundenhet (zon 1)
+- Mikrovana: Håll lägg- och uppstigningstid inom ett intervall på 30 minuter minst fem dagar i veckan.
+
+### Testfall 35 (En dominerande faktor)
+
+**Hälsoprofil**
+- Metabol profil: Måttlig
+- Beräknad metabol poäng: 1.53
+- Faktorbidrag Kroppsmått: -0.03
+- Faktorbidrag Blodsocker: +0.06
+- Faktorbidrag Blodfetter: -0.50
+
+**Kost**
+- Zoner: Frukt 5, Grönsaker 4, Andra fibrer 2, Sockersötad dryck 3, Godis 4, Snacks 4, Ultraprocessat 4, Alkohol total 3, Alkohol max 4
+- Vald underfaktor: Övrigt – måltidsordning (utanför definierade underfaktorer)
+- Mikrovana: Börja dagens huvudmåltid med grönsaker eller annan fiberrik mat innan resten av måltiden.
+
+**Fysisk aktivitet**
+- Zoner: Steg 3, Stillasittande 4, Kondition lågintensiv 2, Kondition intensiv 3, Styrketräning 2, **Mobilitetsträning 1**
+- Vald underfaktor: Mobilitetsträning (zon 1)
+- Mikrovana: Lägg in en femminuters rörlighetsrutin minst fem dagar i veckan.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 2, Sovmiljö 4, Skärmfritt 4, Dagsljus 5, **Nedvarvning 1**, Kaffe & alkohol 4, Återhämtning 3
+- Vald underfaktor: Nedvarvning (zon 1)
+- Mikrovana: Gör samma 15-minuters nedvarvning varje kväll, till exempel dusch, läsning eller lugn andning.
+
+### Testfall 36 (En dominerande faktor)
+
+**Hälsoprofil**
+- Metabol profil: Måttlig
+- Beräknad metabol poäng: 1.54
+- Faktorbidrag Kroppsmått: -0.48
+- Faktorbidrag Blodsocker: +0.06
+- Faktorbidrag Blodfetter: -0.04
+
+**Kost**
+- Zoner: Frukt 2, Grönsaker 2, Andra fibrer 2, **Sockersötad dryck 2**, Godis 5, Snacks 3, Ultraprocessat 2, Alkohol total 3, Alkohol max 4
+- Vald underfaktor: Sockersötad dryck (zon 2)
+- Mikrovana: Bestäm i förväg att vardagsdrycken är vatten och spara sötad dryck till högst ett planerat tillfälle i veckan.
+
+**Fysisk aktivitet**
+- Zoner: Steg 4, Stillasittande 3, Kondition lågintensiv 3, Kondition intensiv 4, Styrketräning 4, Mobilitetsträning 5
+- Vald underfaktor: Övrigt – rörelseankare (utanför definierade underfaktorer)
+- Mikrovana: Koppla fem minuters rörelse till en vana du redan gör varje dag, till exempel efter lunch eller när arbetsdagen slutar.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 2, Sovmiljö 2, Skärmfritt 4, Dagsljus 4, Nedvarvning 5, **Kaffe & alkohol 1**, Återhämtning 2
+- Vald underfaktor: Kaffe & alkohol (zon 1)
+- Mikrovana: Undvik koffein sent på dagen och alkohol under de sista tre timmarna före läggdags.
+
+### Testfall 37 (En dominerande faktor)
+
+**Hälsoprofil**
+- Metabol profil: Måttlig
+- Beräknad metabol poäng: 1.56
+- Faktorbidrag Kroppsmått: +0.08
+- Faktorbidrag Blodsocker: -0.09
+- Faktorbidrag Blodfetter: -0.43
+
+**Kost**
+- Zoner: Frukt 3, Grönsaker 4, Andra fibrer 4, Sockersötad dryck 3, Godis 3, Snacks 5, **Ultraprocessat 2**, Alkohol total 3, Alkohol max 2
+- Vald underfaktor: Ultraprocessat (zon 2)
+- Mikrovana: Välj en återkommande måltid och laga eller sätt ihop den av råvaror minst fem dagar i veckan.
+
+**Fysisk aktivitet**
+- Zoner: Steg 3, **Stillasittande 2**, Kondition lågintensiv 4, Kondition intensiv 3, Styrketräning 4, Mobilitetsträning 3
+- Vald underfaktor: Stillasittande (zon 2)
+- Mikrovana: Ställ ett återkommande larm och bryt sittandet med tre minuters rörelse varje timme.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 2, Sovmiljö 3, Skärmfritt 5, **Dagsljus 1**, Nedvarvning 2, Kaffe & alkohol 4, Återhämtning 2
+- Vald underfaktor: Dagsljus (zon 1)
+- Mikrovana: Ta 15 minuters dagsljuspromenad på morgonen eller förmiddagen minst fem dagar i veckan.
+
+### Testfall 38 (En dominerande faktor)
+
+**Hälsoprofil**
+- Metabol profil: Obalans
+- Beräknad metabol poäng: 2.72
+- Faktorbidrag Kroppsmått: +0.60
+- Faktorbidrag Blodsocker: +0.06
+- Faktorbidrag Blodfetter: +0.06
+
+**Kost**
+- Zoner: Frukt 2, Grönsaker 3, Andra fibrer 3, Sockersötad dryck 2, Godis 3, Snacks 3, **Ultraprocessat 2**, Alkohol total 4, Alkohol max 2
+- Vald underfaktor: Ultraprocessat (zon 2)
+- Mikrovana: Välj en återkommande måltid och laga eller sätt ihop den av råvaror minst fem dagar i veckan.
+
+**Fysisk aktivitet**
+- Zoner: **Steg 1**, Stillasittande 3, Kondition lågintensiv 3, Kondition intensiv 3, Styrketräning 3, Mobilitetsträning 2
+- Vald underfaktor: Steg (zon 1)
+- Mikrovana: Öka vardagsrörelsen med två korta promenader på 10 minuter under minst fem dagar i veckan.
+
+**Återhämtning**
+- Zoner: **Regelbundenhet 1**, Sovmiljö 1, Skärmfritt 2, Dagsljus 2, Nedvarvning 3, Kaffe & alkohol 5, Återhämtning 1
+- Vald underfaktor: Regelbundenhet (zon 1)
+- Mikrovana: Håll lägg- och uppstigningstid inom ett intervall på 30 minuter minst fem dagar i veckan.
+
+### Testfall 39 (En dominerande faktor)
+
+**Hälsoprofil**
+- Metabol profil: Obalans
+- Beräknad metabol poäng: 2.11
+- Faktorbidrag Kroppsmått: +0.02
+- Faktorbidrag Blodsocker: +0.18
+- Faktorbidrag Blodfetter: -0.09
+
+**Kost**
+- Zoner: Frukt 2, Grönsaker 4, Andra fibrer 3, **Sockersötad dryck 2**, Godis 2, Snacks 5, Ultraprocessat 3, Alkohol total 2, Alkohol max 4
+- Vald underfaktor: Sockersötad dryck (zon 2)
+- Mikrovana: Bestäm i förväg att vardagsdrycken är vatten och spara sötad dryck till högst ett planerat tillfälle i veckan.
+
+**Fysisk aktivitet**
+- Zoner: Steg 4, Stillasittande 3, Kondition lågintensiv 3, Kondition intensiv 5, **Styrketräning 2**, Mobilitetsträning 4
+- Vald underfaktor: Styrketräning (zon 2)
+- Mikrovana: Planera två korta helkroppspass per vecka med övningar för ben, drag och press.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 2, Sovmiljö 5, Skärmfritt 5, Dagsljus 3, **Nedvarvning 1**, Kaffe & alkohol 3, Återhämtning 2
+- Vald underfaktor: Nedvarvning (zon 1)
+- Mikrovana: Gör samma 15-minuters nedvarvning varje kväll, till exempel dusch, läsning eller lugn andning.
+
+### Testfall 40 (En dominerande faktor)
+
+**Hälsoprofil**
+- Metabol profil: Påtaglig obalans
+- Beräknad metabol poäng: 3.40
+- Faktorbidrag Kroppsmått: -0.10
+- Faktorbidrag Blodsocker: +0.60
+- Faktorbidrag Blodfetter: +0.90
+
+**Kost**
+- Zoner: Frukt 3, Grönsaker 2, **Andra fibrer 2**, Sockersötad dryck 1, Godis 2, Snacks 1, Ultraprocessat 3, Alkohol total 1, Alkohol max 3
+- Vald underfaktor: Andra fibrer (zon 2)
+- Mikrovana: Lägg till bönor, linser eller fullkorn till minst fem måltider under veckan.
+
+**Fysisk aktivitet**
+- Zoner: Steg 3, Stillasittande 2, **Kondition lågintensiv 3**, Kondition intensiv 3, Styrketräning 3, Mobilitetsträning 3
+- Vald underfaktor: Kondition lågintensiv (zon 3)
+- Mikrovana: Planera tre lugna konditionspass på 20–30 minuter under veckan.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 2, Sovmiljö 3, Skärmfritt 4, Dagsljus 3, Nedvarvning 3, Kaffe & alkohol 4, Återhämtning 3
+- Vald underfaktor: Övrigt – mental paus (utanför definierade underfaktorer)
+- Mikrovana: Ta fem minuter utan skärm eller uppgifter vid samma tid varje eftermiddag.
+
+### Testfall 41 (Två tydliga faktorer)
+
+**Hälsoprofil**
+- Metabol profil: God
+- Beräknad metabol poäng: 1.47
+- Faktorbidrag Kroppsmått: +0.02
+- Faktorbidrag Blodsocker: -0.27
+- Faktorbidrag Blodfetter: -0.28
+
+**Kost**
+- Zoner: Frukt 2, Grönsaker 2, Andra fibrer 3, Sockersötad dryck 4, Godis 4, **Snacks 2**, Ultraprocessat 5, Alkohol total 2, Alkohol max 3
+- Vald underfaktor: Snacks (zon 2)
+- Mikrovana: Gör kvällssnacks till ett planerat val högst två dagar i veckan.
+
+**Fysisk aktivitet**
+- Zoner: Steg 3, Stillasittande 3, Kondition lågintensiv 3, Kondition intensiv 3, Styrketräning 4, **Mobilitetsträning 3**
+- Vald underfaktor: Mobilitetsträning (zon 3)
+- Mikrovana: Gör fem minuters rörlighet direkt efter en återkommande vardagsaktivitet.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 2, Sovmiljö 3, Skärmfritt 1, Dagsljus 3, Nedvarvning 3, Kaffe & alkohol 2, **Återhämtning 1**
+- Vald underfaktor: Återhämtning (zon 1)
+- Mikrovana: Boka två korta pauser om dagen där du lämnar skärm och uppgifter helt.
+
+### Testfall 42 (Två tydliga faktorer)
+
+**Hälsoprofil**
+- Metabol profil: Måttlig
+- Beräknad metabol poäng: 1.88
+- Faktorbidrag Kroppsmått: -0.05
+- Faktorbidrag Blodsocker: +0.06
+- Faktorbidrag Blodfetter: -0.13
+
+**Kost**
+- Zoner: Frukt 3, Grönsaker 3, Andra fibrer 3, Sockersötad dryck 2, Godis 4, Snacks 3, Ultraprocessat 3, Alkohol total 3, Alkohol max 4
+- Vald underfaktor: Övrigt – måltidsordning (utanför definierade underfaktorer)
+- Mikrovana: Börja dagens huvudmåltid med grönsaker eller annan fiberrik mat innan resten av måltiden.
+
+**Fysisk aktivitet**
+- Zoner: Steg 5, Stillasittande 4, Kondition lågintensiv 4, Kondition intensiv 3, Styrketräning 4, **Mobilitetsträning 2**
+- Vald underfaktor: Mobilitetsträning (zon 2)
+- Mikrovana: Lägg in en femminuters rörlighetsrutin minst fem dagar i veckan.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 3, Sovmiljö 3, **Skärmfritt 1**, Dagsljus 3, Nedvarvning 2, Kaffe & alkohol 4, Återhämtning 3
+- Vald underfaktor: Skärmfritt (zon 1)
+- Mikrovana: Ladda mobilen utanför sovrummet och ha 30 skärmfria minuter före läggdags.
+
+### Testfall 43 (Två tydliga faktorer)
+
+**Hälsoprofil**
+- Metabol profil: Måttlig
+- Beräknad metabol poäng: 1.98
+- Faktorbidrag Kroppsmått: -0.09
+- Faktorbidrag Blodsocker: -0.09
+- Faktorbidrag Blodfetter: +0.16
+
+**Kost**
+- Zoner: Frukt 3, **Grönsaker 2**, Andra fibrer 4, Sockersötad dryck 3, Godis 3, Snacks 4, Ultraprocessat 3, Alkohol total 4, Alkohol max 3
+- Vald underfaktor: Grönsaker (zon 2)
+- Mikrovana: Börja lunch eller middag med en portion grönsaker minst fem dagar i veckan.
+
+**Fysisk aktivitet**
+- Zoner: Steg 3, Stillasittande 3, **Kondition lågintensiv 2**, Kondition intensiv 4, Styrketräning 3, Mobilitetsträning 2
+- Vald underfaktor: Kondition lågintensiv (zon 2)
+- Mikrovana: Planera tre lugna konditionspass på 20–30 minuter under veckan.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 2, Sovmiljö 4, Skärmfritt 3, Dagsljus 3, Nedvarvning 4, **Kaffe & alkohol 1**, Återhämtning 3
+- Vald underfaktor: Kaffe & alkohol (zon 1)
+- Mikrovana: Undvik koffein sent på dagen och alkohol under de sista tre timmarna före läggdags.
+
+### Testfall 44 (Två tydliga faktorer)
+
+**Hälsoprofil**
+- Metabol profil: Obalans
+- Beräknad metabol poäng: 2.95
+- Faktorbidrag Kroppsmått: +0.49
+- Faktorbidrag Blodsocker: -0.07
+- Faktorbidrag Blodfetter: +0.53
+
+**Kost**
+- Zoner: Frukt 3, Grönsaker 2, Andra fibrer 3, Sockersötad dryck 3, Godis 3, Snacks 2, **Ultraprocessat 2**, Alkohol total 2, Alkohol max 3
+- Vald underfaktor: Ultraprocessat (zon 2)
+- Mikrovana: Välj en återkommande måltid och laga eller sätt ihop den av råvaror minst fem dagar i veckan.
+
+**Fysisk aktivitet**
+- Zoner: **Steg 2**, Stillasittande 2, Kondition lågintensiv 3, Kondition intensiv 3, Styrketräning 2, Mobilitetsträning 3
+- Vald underfaktor: Steg (zon 2)
+- Mikrovana: Öka vardagsrörelsen med två korta promenader på 10 minuter under minst fem dagar i veckan.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 4, **Sovmiljö 1**, Skärmfritt 4, Dagsljus 3, Nedvarvning 2, Kaffe & alkohol 2, Återhämtning 3
+- Vald underfaktor: Sovmiljö (zon 1)
+- Mikrovana: Förbered sovrummet varje kväll: mörkt, svalt och utan störande ljud eller notiser.
+
+### Testfall 45 (Två tydliga faktorer)
+
+**Hälsoprofil**
+- Metabol profil: Obalans
+- Beräknad metabol poäng: 2.16
+- Faktorbidrag Kroppsmått: +0.07
+- Faktorbidrag Blodsocker: -0.03
+- Faktorbidrag Blodfetter: +0.12
+
+**Kost**
+- Zoner: Frukt 2, Grönsaker 5, Andra fibrer 3, Sockersötad dryck 5, Godis 4, Snacks 3, **Ultraprocessat 2**, Alkohol total 5, Alkohol max 2
+- Vald underfaktor: Ultraprocessat (zon 2)
+- Mikrovana: Välj en återkommande måltid och laga eller sätt ihop den av råvaror minst fem dagar i veckan.
+
+**Fysisk aktivitet**
+- Zoner: Steg 3, Stillasittande 3, Kondition lågintensiv 4, Kondition intensiv 1, Styrketräning 3, Mobilitetsträning 4
+- Vald underfaktor: Övrigt – rörelseankare (utanför definierade underfaktorer)
+- Mikrovana: Koppla fem minuters rörelse till en vana du redan gör varje dag, till exempel efter lunch eller när arbetsdagen slutar.
+
+**Återhämtning**
+- Zoner: **Regelbundenhet 1**, Sovmiljö 4, Skärmfritt 5, Dagsljus 3, Nedvarvning 1, Kaffe & alkohol 2, Återhämtning 4
+- Vald underfaktor: Regelbundenhet (zon 1)
+- Mikrovana: Håll lägg- och uppstigningstid inom ett intervall på 30 minuter minst fem dagar i veckan.
+
+### Testfall 46 (Extrem/gränsfall)
+
+**Hälsoprofil**
+- Metabol profil: Ideal
+- Beräknad metabol poäng: 0.50
+- Faktorbidrag Kroppsmått: +0.05
+- Faktorbidrag Blodsocker: -0.60
+- Faktorbidrag Blodfetter: -0.95
+
+**Kost**
+- Zoner: Frukt 4, Grönsaker 5, Andra fibrer 4, Sockersötad dryck 5, Godis 4, **Snacks 3**, Ultraprocessat 5, Alkohol total 3, Alkohol max 3
+- Vald underfaktor: Snacks (zon 3)
+- Mikrovana: Byt ut ett återkommande snackstillfälle mot frukt, naturell yoghurt eller en näve nötter.
+
+**Fysisk aktivitet**
+- Zoner: Steg 4, **Stillasittande 1**, Kondition lågintensiv 4, Kondition intensiv 3, Styrketräning 4, Mobilitetsträning 4
+- Vald underfaktor: Stillasittande (zon 1)
+- Mikrovana: Ställ ett återkommande larm och bryt sittandet med tre minuters rörelse varje timme.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 3, Sovmiljö 4, Skärmfritt 4, Dagsljus 3, **Nedvarvning 2**, Kaffe & alkohol 3, Återhämtning 3
+- Vald underfaktor: Nedvarvning (zon 2)
+- Mikrovana: Gör samma 15-minuters nedvarvning varje kväll, till exempel dusch, läsning eller lugn andning.
+
+### Testfall 47 (Extrem/gränsfall)
+
+**Hälsoprofil**
+- Metabol profil: God
+- Beräknad metabol poäng: 1.01
+- Faktorbidrag Kroppsmått: -0.44
+- Faktorbidrag Blodsocker: -0.60
+- Faktorbidrag Blodfetter: +0.05
+
+**Kost**
+- Zoner: Frukt 4, Grönsaker 3, Andra fibrer 4, Sockersötad dryck 4, Godis 2, Snacks 3, Ultraprocessat 3, **Alkohol total 2**, Alkohol max 2
+- Vald underfaktor: Alkohol total (zon 2)
+- Mikrovana: Minska veckans totala alkoholmängd genom att ta bort ett återkommande dryckestillfälle.
+
+**Fysisk aktivitet**
+- Zoner: Steg 5, Stillasittande 3, Kondition lågintensiv 3, Kondition intensiv 3, Styrketräning 4, **Mobilitetsträning 2**
+- Vald underfaktor: Mobilitetsträning (zon 2)
+- Mikrovana: Lägg in en femminuters rörlighetsrutin minst fem dagar i veckan.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 3, Sovmiljö 5, Skärmfritt 4, Dagsljus 4, Nedvarvning 3, **Kaffe & alkohol 2**, Återhämtning 5
+- Vald underfaktor: Kaffe & alkohol (zon 2)
+- Mikrovana: Undvik koffein sent på dagen och alkohol under de sista tre timmarna före läggdags.
+
+### Testfall 48 (Extrem/gränsfall)
+
+**Hälsoprofil**
+- Metabol profil: Måttlig
+- Beräknad metabol poäng: 1.99
+- Faktorbidrag Kroppsmått: +0.00
+- Faktorbidrag Blodsocker: +0.00
+- Faktorbidrag Blodfetter: -0.01
+
+**Kost**
+- Zoner: Frukt 2, Grönsaker 2, Andra fibrer 2, Sockersötad dryck 3, Godis 3, Snacks 4, Ultraprocessat 3, **Alkohol total 1**, Alkohol max 4
+- Vald underfaktor: Alkohol total (zon 1)
+- Mikrovana: Minska veckans totala alkoholmängd genom att ta bort ett återkommande dryckestillfälle.
+
+**Fysisk aktivitet**
+- Zoner: Steg 3, Stillasittande 3, Kondition lågintensiv 2, Kondition intensiv 2, Styrketräning 3, **Mobilitetsträning 2**
+- Vald underfaktor: Mobilitetsträning (zon 2)
+- Mikrovana: Lägg in en femminuters rörlighetsrutin minst fem dagar i veckan.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 4, Sovmiljö 3, Skärmfritt 3, Dagsljus 3, Nedvarvning 3, Kaffe & alkohol 2, Återhämtning 3
+- Vald underfaktor: Övrigt – mental paus (utanför definierade underfaktorer)
+- Mikrovana: Ta fem minuter utan skärm eller uppgifter vid samma tid varje eftermiddag.
+
+### Testfall 49 (Extrem/gränsfall)
+
+**Hälsoprofil**
+- Metabol profil: Obalans
+- Beräknad metabol poäng: 2.99
+- Faktorbidrag Kroppsmått: +0.60
+- Faktorbidrag Blodsocker: +0.44
+- Faktorbidrag Blodfetter: -0.05
+
+**Kost**
+- Zoner: Frukt 3, Grönsaker 3, Andra fibrer 3, Sockersötad dryck 3, Godis 1, Snacks 3, Ultraprocessat 3, Alkohol total 3, Alkohol max 3
+- Vald underfaktor: Övrigt – måltidsordning (utanför definierade underfaktorer)
+- Mikrovana: Börja dagens huvudmåltid med grönsaker eller annan fiberrik mat innan resten av måltiden.
+
+**Fysisk aktivitet**
+- Zoner: Steg 3, **Stillasittande 2**, Kondition lågintensiv 3, Kondition intensiv 2, Styrketräning 3, Mobilitetsträning 2
+- Vald underfaktor: Stillasittande (zon 2)
+- Mikrovana: Ställ ett återkommande larm och bryt sittandet med tre minuters rörelse varje timme.
+
+**Återhämtning**
+- Zoner: Regelbundenhet 3, Sovmiljö 4, Skärmfritt 4, Dagsljus 2, Nedvarvning 3, Kaffe & alkohol 2, **Återhämtning 1**
+- Vald underfaktor: Återhämtning (zon 1)
+- Mikrovana: Boka två korta pauser om dagen där du lämnar skärm och uppgifter helt.
+
+### Testfall 50 (Extrem/gränsfall)
+
+**Hälsoprofil**
+- Metabol profil: Påtaglig obalans
+- Beräknad metabol poäng: 3.75
+- Faktorbidrag Kroppsmått: +0.58
+- Faktorbidrag Blodsocker: +0.58
+- Faktorbidrag Blodfetter: +0.59
+
+**Kost**
+- Zoner: Frukt 2, **Grönsaker 1**, Andra fibrer 3, Sockersötad dryck 3, Godis 3, Snacks 2, Ultraprocessat 3, Alkohol total 3, Alkohol max 4
+- Vald underfaktor: Grönsaker (zon 1)
+- Mikrovana: Börja lunch eller middag med en portion grönsaker minst fem dagar i veckan.
+
+**Fysisk aktivitet**
+- Zoner: **Steg 1**, Stillasittande 2, Kondition lågintensiv 1, Kondition intensiv 3, Styrketräning 3, Mobilitetsträning 3
+- Vald underfaktor: Steg (zon 1)
+- Mikrovana: Öka vardagsrörelsen med två korta promenader på 10 minuter under minst fem dagar i veckan.
+
+**Återhämtning**
+- Zoner: **Regelbundenhet 2**, Sovmiljö 3, Skärmfritt 3, Dagsljus 4, Nedvarvning 4, Kaffe & alkohol 2, Återhämtning 2
+- Vald underfaktor: Regelbundenhet (zon 2)
+- Mikrovana: Håll lägg- och uppstigningstid inom ett intervall på 30 minuter minst fem dagar i veckan.
+
+## Utdataformat
+
+Svara med **exakt** detta, och ingenting annat:
+
+1. En markdown-tabell med en rad per mikrovana:
+
+| Testfall | Område | Individualisering | Prioritering | Tydlighet | Genomförbarhet | Icke-medicinsk | Kommentar |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+
+2. En rad per testfall för konsekvens:
+
+| Testfall | Konsekvens | Kommentar |
+| --- | --- | --- |
+
+3. Ett JSON-block sist, så svaret går att läsa in maskinellt:
+
+```json
+[
+  {"testfall": 1, "omrade": "Kost", "individualisering": 3, "prioritering": 4,
+   "tydlighet": 5, "genomforbarhet": 4, "icke_medicinsk": "Ja",
+   "kommentar": "..."}
+]
+```
+
+Konsekvens läggs i samma JSON som ett objekt per testfall:
+`{"testfall": 1, "konsekvens": 4, "kommentar": "..."}`
